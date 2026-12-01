@@ -511,7 +511,7 @@ The security of the composite Attester therefore relies on the following assumpt
 * The state of the device has not changed between the time its artefacts were captured and the time they were retrieved.
 
 None of these threats is mitigated by the DAT itself.
-Deployments SHOULD ensure that the Lead Attester's own Evidence conveys the information needed to establish that the above assumptions hold, e.g., by measuring the software involved in evidence collection, so that the Verifier (or Relying Party) can evaluate it and make an informed decision.
+Deployments should ensure that the Lead Attester's own Evidence conveys the information needed to establish that the above assumptions hold, e.g., by measuring the software involved in evidence collection, so that the Verifier (or Relying Party) can evaluate it and make an informed decision.
 Where such assumptions cannot be made, raw claims ({{spdm-raw-claims}}) allow the Verifier to establish freshness directly with the device.
 
 # Privacy Considerations
