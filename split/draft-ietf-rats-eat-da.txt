@@ -1122,7 +1122,7 @@ Table of Contents
       artefacts were captured and the time they were retrieved.
 
    None of these threats is mitigated by the DAT itself.  Deployments
-   SHOULD ensure that the Lead Attester's own Evidence conveys the
+   should ensure that the Lead Attester's own Evidence conveys the
    information needed to establish that the above assumptions hold,
    e.g., by measuring the software involved in evidence collection, so
    that the Verifier (or Relying Party) can evaluate it and make an
