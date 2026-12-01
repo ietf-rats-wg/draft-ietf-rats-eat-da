@@ -11,5 +11,6 @@ spdm-extracted-claims = {
 spdm-raw-artefacts = {
   ? vca-claim
   ? &(raw-measurements: 3809) => bytes
+  ? challenge-claim
 }
 

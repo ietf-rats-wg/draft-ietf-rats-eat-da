@@ -5,6 +5,7 @@ DA_TOKEN_FRAGS += library.cddl
 DA_TOKEN_FRAGS += spdm-measurement.cddl
 DA_TOKEN_FRAGS += spdm-certificates.cddl
 DA_TOKEN_FRAGS += spdm-measurements.cddl
+DA_TOKEN_FRAGS += spdm-signature.cddl
 DA_TOKEN_FRAGS += pcie-legacy-claims.cddl
 DA_TOKEN_FRAGS += tdisp-device-interface-report.cddl
 DA_TOKEN_FRAGS += non-empty.cddl

@@ -1,6 +1,8 @@
 ; Negotiation transcript (GET_VERSION ... ALGORITHMS)
 vca-claim = ( &(vca: 3804) => bytes )
 
+challenge-claim = ( &(challenge: 3807) => spdm-signature )
+
 tdisp-claim = ( &(tdisp-device-interface-report: 3808) => tdisp-device-interface-report )
 
 ; Metadata needed to interpret the MEL, normally found in the VCA
