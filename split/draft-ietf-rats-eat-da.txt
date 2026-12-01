@@ -5,10 +5,10 @@
 Remote ATtestation ProcedureS                                 M. Poirier
 Internet-Draft                                                    Linaro
 Intended status: Standards Track                             H. Birkholz
-Expires: 31 May 2027                                      Fraunhofer SIT
+Expires: 4 June 2027                                      Fraunhofer SIT
                                                               T. Fossati
                                                                   NVIDIA
-                                                        27 November 2026
+                                                         1 December 2026
 
 
             An EAT Profile for Trustworthy Device Assignment
@@ -61,7 +61,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 31 May 2027.
+   This Internet-Draft will expire on 4 June 2027.
 
 Copyright Notice
 
@@ -83,9 +83,10 @@ Table of Contents
    2.  Conventions and Definitions
    3.  Device Assignment Token (DAT) Claims
      3.1.  SPDM Claims
-       3.1.1.  SPDM Raw Claims
-       3.1.2.  SPDM Extracted Claims
-       3.1.3.  Submodule Naming
+       3.1.1.  Trust Models
+       3.1.2.  SPDM Raw Claims
+       3.1.3.  SPDM Extracted Claims
+       3.1.4.  Submodule Naming
      3.2.  PCIe Legacy Device Claims
        3.2.1.  Submodule Naming
    4.  DAT EAT Profile
@@ -100,6 +101,7 @@ Table of Contents
      5.3.  Claims Registrations
    6.  Collated CDDL
    7.  Security Considerations
+     7.1.  Extracted Claims
    8.  Privacy Considerations
    9.  IANA Considerations
      9.1.  New CWT Claims Registrations
@@ -112,8 +114,9 @@ Table of Contents
        9.1.7.  SPDM Certificate Chain Claim
        9.1.8.  SPDM Raw Measurement Extension Log Claim
        9.1.9.   TDISP Device Interface Report
-       9.1.10. SPDM Raw Artefacts Claim
-       9.1.11. SPDM Extracted Measurement Extension Log Claim
+       9.1.10.  SPDM Challenge Claim
+       9.1.11. SPDM Raw Artefacts Claim
+       9.1.12. SPDM Extracted Measurement Extension Log Claim
    10. References
      10.1.  Normative References
      10.2.  Informative References
@@ -261,7 +264,7 @@ Table of Contents
    standard claims-set based on the bus or protocol the device supports.
    The syntax of the device name depends on the type of bus or protocol
    used.  Each name consists of two parts joined by a colon: a namespace
-   and a bus-specific name.  See Section 3.1.3 for SPDM devices, and
+   and a bus-specific name.  See Section 3.1.4 for SPDM devices, and
    Section 3.2.1 for legacy PCIe devices.  As previously mentioned, this
    draft currently defines the claims-sets (raw and extracted) for SPDM
    compliant devices and PCIe legacy devices that do not support the
@@ -288,13 +291,13 @@ Table of Contents
    device to be attested.  SPDM claims come in two flavours, each with
    its own EAT profile identifier and claims-set:
 
-   *  Raw claims (Section 3.1.1) carry a verbatim transcript of the
+   *  Raw claims (Section 3.1.2) carry a verbatim transcript of the
       relevant SPDM message exchanges, each carried in a dedicated
       claim.  They target Verifiers that want to re-check the protocol
       run, including the device's signature, which covers the nonce
       supplied by the Verifier.
 
-   *  Extracted claims (Section 3.1.2) carry a synthesised, yet
+   *  Extracted claims (Section 3.1.3) carry a synthesised, yet
       faithful, view of the core properties of the device: its identity
       and the state of its firmware and configuration.  They target
       Verifiers that only need identity and state, and benefit from
@@ -305,7 +308,7 @@ Table of Contents
    Extractor can then turn the raw claims into extracted claims.  A Lead
    Attester can forward raw claims or extracted claims to the Verifier.
    Extracted claims can optionally carry the raw artefacts they were
-   derived from (Section 3.1.2.3).
+   derived from (Section 3.1.3.3).
 
                     .-------------.
                    | Verifier / RP |
@@ -341,9 +344,33 @@ Table of Contents
    A DAT MUST NOT contain both a raw and an extracted claims-set for the
    same device.  An Attester that needs to convey both forms for a
    device uses the extracted claims-set and includes the raw artefacts
-   in it (Section 3.1.2.3).
+   in it (Section 3.1.3.3).
 
-3.1.1.  SPDM Raw Claims
+3.1.1.  Trust Models
+
+   Raw and extracted claims reflect different trust relationships
+   between the Verifier (or Relying Party) and the Lead Attester.
+
+   Extracted claims assume that the Lead Attester is trusted.  The Lead
+   Attester, possibly acting as an internal Verifier (Section 3.4 of
+   [RFC9334]), has interacted with the device, validated what it
+   received (e.g., checked the device's signature and the certificate
+   chain), and vouches for the result by signing the DAT with its own
+   key.  The Verifier (or Relying Party) relies on that signature to
+   establish the authenticity of the extracted claims.  It has no
+   visibility into the exchange between the Lead Attester and the
+   device.
+
+   Raw claims assume that the Lead Attester is not trusted.  The Lead
+   Attester only relays the SPDM artefacts, and the Verifier (or Relying
+   Party) wants, in effect, to talk directly to the device.  To this
+   end, the Verifier supplies a nonce that the Lead Attester forwards to
+   the device, and verifies the signature that the device generates over
+   the resulting transcript, using the certificate chain conveyed in the
+   claims-set.  Freshness and authenticity are thus established between
+   the Verifier and the device, regardless of the Lead Attester.
+
+3.1.2.  SPDM Raw Claims
 
    The raw claims-set conveys the SPDM artefacts as opaque byte strings,
    without interpreting its content.  It consists of:
@@ -363,14 +390,17 @@ Table of Contents
       itself.
 
    *  certificate-chain: the certificates provided by the device, in the
-      format defined in Section 3.1.2.2.
+      format defined in Section 3.1.3.2.
 
    *  raw-measurement-extension-log (optional): the Measurement
       Extension Log (MEL), as defined in [SPDM], either inlined as a
-      byte string or detached (Section 3.1.2.4).
+      byte string or detached (Section 3.1.3.4).
+
+   *  challenge (optional): the signature block of the CHALLENGE_AUTH
+      exchange (Section 3.1.3.5).
 
    *  tdisp-device-interface-report (optional): the TDISP Device
-      Interface Report (Section 3.1.2.5).
+      Interface Report (Section 3.1.3.6).
 
    =============== NOTE: '\' line wrapping per RFC 8792 ================
 
@@ -379,29 +409,30 @@ Table of Contents
      vca-claim
      ? &(raw-measurements: 3809) => bytes   ; GET_MEASUREMENTS / \
                                                  MEASUREMENTS transcript
+     ? challenge-claim
      &(certificate-chain: 3810) => spdm-certificates
      ? &(raw-measurement-extension-log: 3811) => bytes / mel-detached
      ? tdisp-claim
    }
 
-3.1.2.  SPDM Extracted Claims
+3.1.3.  SPDM Extracted Claims
 
    The extracted claims-set conveys information that has been parsed out
    of the SPDM artefacts.  It consists of:
 
    *  extracted-measurements (optional): the measurements
-      (Section 3.1.2.1).  It is absent if the device does not support
+      (Section 3.1.3.1).  It is absent if the device does not support
       measurements (see the MEAS_CAP field in the CAPABILITIES response
       of [SPDM]).
 
-   *  certificates: the certificates (Section 3.1.2.2), from which the
+   *  certificates: the certificates (Section 3.1.3.2), from which the
       identity of the device is derived.
 
    *  raw-artefacts (optional): the raw transcripts from which the
-      claims above were extracted (Section 3.1.2.3).
+      claims above were extracted (Section 3.1.3.3).
 
    *  extracted-measurement-extension-log (optional): the Measurement
-      Extension Log, either inlined or detached (Section 3.1.2.4).  The
+      Extension Log, either inlined or detached (Section 3.1.3.4).  The
       inlined form (mel-data) carries, together with the log itself, the
       metadata needed to interpret it that would otherwise be found in
       the VCA: the selected MEL specification (mel-specification-sel)
@@ -409,7 +440,7 @@ Table of Contents
       specification-sel).
 
    *  tdisp-device-interface-report (optional): the TDISP Device
-      Interface Report (Section 3.1.2.5).
+      Interface Report (Section 3.1.3.6).
 
    =============== NOTE: '\' line wrapping per RFC 8792 ================
 
@@ -428,9 +459,10 @@ Table of Contents
    spdm-raw-artefacts = {
      ? vca-claim
      ? &(raw-measurements: 3809) => bytes
+     ? challenge-claim
    }
 
-3.1.2.1.  Measurements Claim
+3.1.3.1.  Measurements Claim
 
    The SPDM specification reserves measurement indexes between 240 and
    255, leaving space for 239 measurements per device.  It should be
@@ -443,7 +475,7 @@ Table of Contents
 
    block-id = 1..239
 
-3.1.2.1.1.  Measurement
+3.1.3.1.1.  Measurement
 
    SPDM measurements start with a component type that reflects one of
    the 10 categories defined by the SPDM specification.  Following is
@@ -479,7 +511,7 @@ Table of Contents
      val: bytes
    ]
 
-3.1.2.2.  Certificate Claims
+3.1.3.2.  Certificate Claims
 
    According to the specification, SPDM compliant devices should support
    at most 8 slots, with slot 0 populated by default.  Slot 0 SHALL
@@ -520,14 +552,15 @@ Table of Contents
    aux-cert-slot-6 = 6
    aux-cert-slot-7 = 7
 
-3.1.2.3.  Raw Artefacts Claim
+3.1.3.3.  Raw Artefacts Claim
 
-   The raw-artefacts claim carries the vca and raw-measurements claims
-   defined in Section 3.1.1, with the same semantics.  All its members
-   are optional.  It is intended for debugging, and for Verifiers that
-   want to cross-check the extracted claims against the transcript.
+   The raw-artefacts claim carries the vca, raw-measurements and
+   challenge claims defined in Section 3.1.2, with the same semantics.
+   All its members are optional.  It is intended for debugging, and for
+   Verifiers that want to cross-check the extracted claims against the
+   transcript.
 
-3.1.2.4.  Detached Measurement Extension Log
+3.1.3.4.  Detached Measurement Extension Log
 
    A MEL can be conveyed detached from the claims-set, e.g., because of
    its size.  In this case, the claim holds a map with a URI (href) from
@@ -536,7 +569,79 @@ Table of Contents
    [RFC10013].  The Verifier MUST check the retrieved MEL against the
    thumbprint.
 
-3.1.2.5.  TDISP Device Interface Report Claim
+3.1.3.5.  SPDM Challenge Claim
+
+   SPDM compliant devices can optionally support the capability to
+   authenticate responders through the challenge-response protocol.
+   Included in the signature are all the elements needed by a third
+   party entity to reconstruct the original transcript signed by the
+   device.  Those elements include M1 for challenge signatures (see CDDL
+   below), the combined SPDM prefix and nonces provided by the requester
+   and responder.  The slot number of the leaf certificate used to sign
+   the measurement log is also provided.
+
+   TODO(mathieu) adjust the challenge definition (i.e., we do not need
+   L1, IIUC)
+
+   =============== NOTE: '\' line wrapping per RFC 8792 ================
+
+   ;
+   ; What follows is based on SPDM v1.3.2 (DSP0274_1.3.2.pdf)
+   ;
+
+   ;
+   ; Algorithms currently supported by SPDM.
+   ; See "MeasurementHashAlgo", table 21, page 79.
+   ;
+   hash-algorithm-type /= &(tpm_alg_sha_256: 0)
+   hash-algorithm-type /= &(tpm_alg_sha_384: 2)
+   hash-algorithm-type /= &(tpm_alg_sha_512: 4)
+   hash-algorithm-type /= &(tpm_alg_sha3_256: 8)
+   hash-algorithm-type /= &(tpm_alg_sha3_384: 16)
+   hash-algorithm-type /= &(tpm_alg_sha3_512: 32)
+   hash-algorithm-type /= &(tpm_alg_sm3_256: 64)
+
+   ;
+   ; See signature generation and verification algorithms for
+   ; CHALLENGE_AUTH message on page 108.
+   ;
+   ; M1 is _one_ of the following:
+   ;
+   ; M1 /= GET_VERSION , GET_CAPABILITIES , NEGOTIATE_ALGORITHMS , \
+                  GET_DIGESTS , GET_CERTIFICATE , CHALLENGE (A1, B1, C1)
+   ; M1 /= GET_VERSION , GET_CAPABILITIES , NEGOTIATE_ALGORITHMS , \
+                                    GET_DIGESTS , CHALLENGE (A1, B3, C1)
+   ; M1 /= GET_VERSION , GET_CAPABILITIES , NEGOTIATE_ALGORITHMS , \
+                                GET_CERTIFICATE , CHALLENGE (A1, B4, C1)
+   ; M1 /= GET_VERSION , GET_CAPABILITIES , NEGOTIATE_ALGORITHMS , \
+                                                  CHALLENGE (A1, B2, C1)
+   ; M1 /= GET_DIGESTS , GET_CERTIFICATE , CHALLENGE (A2, B1, C1)
+   ; M1 /= GET_DIGESTS , CHALLENGE (A2, B3, C1)
+   ; M1 /= GET_CERTIFICATE , CHALLENGE (A2, B4, C1)
+   ; M1 /= CHALLENGE (A2, B2, C1)
+   ;
+   ; See signature generation and verification algorithms for
+   ; MEASUREMENTS messages on page 126.
+   ;
+   ; L1 = Concatenate(VCA, GET_MEASUREMENTS_REQUEST1,
+   ;               MEASUREMENTS_RESPONSE1, ...,
+   ;               GET_MEASUREMENTS_REQUESTn-1,
+   ;               MEASUREMENTS_RESPONSEn-1,
+   ;               GET_MEASUREMENTS_REQUESTn, MEASUREMENTS_RESPONSEn)
+   ;
+   spdm-signature = {
+      &(slot: 1) => 0..7, ; Slot of the certificate chain used to
+                          ; authenticate the measurement.  Default
+                          ; should be 0.
+      &(requester-nonce: 2) => bytes .size 32,
+      &(responder-nonce: 3) => bytes .size 32,
+      &(combined-spdm-prefix: 4) => bytes .size 100,
+      &(IL1: 5) => bytes, ; M1 or L1 (see comment above)
+      &(base-hash-algo: 6) => hash-algorithm-type,
+      &(signature: 7) => bytes
+   }
+
+3.1.3.6.  TDISP Device Interface Report Claim
 
    A TDISP Device Interface Report can only be obtained if the device
    interface has transitioned to the CONFIG_LOCK or RUN state of the
@@ -604,7 +709,7 @@ Table of Contents
                               bit3: 3,
                              )
 
-3.1.3.  Submodule Naming
+3.1.4.  Submodule Naming
 
    The namespace used for SPDM submodules is "spdm".
 
@@ -794,7 +899,7 @@ Table of Contents
    submod keys associated with it.  When creating this convention,
    ensure that it does not clash with any existing ones.
 
-   See Section 3.1.3 for the blueprint.
+   See Section 3.1.4 for the blueprint.
 
    The concrete name derived by the naming scheme is anticipated to be
    used to map the Attester to a corresponding CoRIM
@@ -829,6 +934,7 @@ Table of Contents
      &(eat_profile: 265) => "tag:ietf.org,2026:eat/da/spdm-raw#1.0",
      vca-claim,
      ? &(raw-measurements: 3809) => bytes,
+     ? challenge-claim,
      &(certificate-chain: 3810) => spdm-certificates,
      ? &(raw-measurement-extension-log: 3811) => bytes / mel-detached,
      ? tdisp-claim,
@@ -846,8 +952,10 @@ Table of Contents
    spdm-raw-artefacts = {
      ? vca-claim,
      ? &(raw-measurements: 3809) => bytes,
+     ? challenge-claim,
    }
    vca-claim = (&(vca: 3804) => bytes)
+   challenge-claim = (&(challenge: 3807) => spdm-signature)
    tdisp-claim = (&(tdisp-device-interface-report: 3808) => tdisp-\
                                                 device-interface-report)
    mel-data = {
@@ -899,6 +1007,19 @@ Table of Contents
    aux-cert-slot-7 = 7
    spdm-measurements = {+ block-id => spdm-measurement}
    block-id = 1 .. 239
+   hash-algorithm-type /= &(tpm_alg_sha_256: 0) / &(tpm_alg_sha_384: 2\
+   ) / &(tpm_alg_sha_512: 4) / &(tpm_alg_sha3_256: 8) / &(\
+   tpm_alg_sha3_384: 16) / &(tpm_alg_sha3_512: 32) / &(tpm_alg_sm3_256\
+                                                                   : 64)
+   spdm-signature = {
+     &(slot: 1) => 0 .. 7,
+     &(requester-nonce: 2) => bytes .size 32,
+     &(responder-nonce: 3) => bytes .size 32,
+     &(combined-spdm-prefix: 4) => bytes .size 100,
+     &(IL1: 5) => bytes,
+     &(base-hash-algo: 6) => hash-algorithm-type,
+     &(signature: 7) => bytes,
+   }
    pcie-legacy-claims = {
      &(eat_profile: 265) => "tag:linaro.org,2025:device-pcie-legacy#1.0\
                                                                     .0",
@@ -980,6 +1101,35 @@ Table of Contents
    implementation of the TDISP specification could be exploited by an
    attacker for side-channel attacks.
 
+7.1.  Extracted Claims
+
+   With extracted claims (Section 3.1.1), the Lead Attester signs the
+   Verifier's nonce, but the nonce is not necessarily conveyed to the
+   device.  As a result, the signature does not protect against replay
+   of device artefacts between the Device Attester and the Lead
+   Attester.
+
+   The security of the composite Attester therefore relies on the
+   following assumptions:
+
+   *  The path between the Lead Attester and the Device Attester is
+      secure, i.e., there are no interposers on the evidence collection
+      path.
+
+   *  The Device Attester has not been compromised.
+
+   *  The state of the device has not changed between the time its
+      artefacts were captured and the time they were retrieved.
+
+   None of these threats is mitigated by the DAT itself.  Deployments
+   SHOULD ensure that the Lead Attester's own Evidence conveys the
+   information needed to establish that the above assumptions hold,
+   e.g., by measuring the software involved in evidence collection, so
+   that the Verifier (or Relying Party) can evaluate it and make an
+   informed decision.  Where such assumptions cannot be made, raw claims
+   (Section 3.1.2) allow the Verifier to establish freshness directly
+   with the device.
+
 8.  Privacy Considerations
 
    A DAT can include a great deal of detail about the execution
@@ -1017,7 +1167,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.2.1 of RFCthis
+   *  Specification Document(s): Section 3.1.3.1 of RFCthis
 
 9.1.2.  SPDM Certificates Claim
 
@@ -1033,7 +1183,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.2.2 of RFCthis
+   *  Specification Document(s): Section 3.1.3.2 of RFCthis
 
 9.1.3.  SPDM VCA Claim
 
@@ -1049,7 +1199,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.1 of RFCthis
+   *  Specification Document(s): Section 3.1.2 of RFCthis
 
 9.1.4.   PCIe Legacy Device Text Claim
 
@@ -1097,7 +1247,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.1 of RFCthis
+   *  Specification Document(s): Section 3.1.2 of RFCthis
 
 9.1.7.  SPDM Certificate Chain Claim
 
@@ -1113,7 +1263,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.1 of RFCthis
+   *  Specification Document(s): Section 3.1.2 of RFCthis
 
 9.1.8.  SPDM Raw Measurement Extension Log Claim
 
@@ -1129,7 +1279,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.1 of RFCthis
+   *  Specification Document(s): Section 3.1.2 of RFCthis
 
 9.1.9.   TDISP Device Interface Report
 
@@ -1145,9 +1295,25 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.2.5 of RFCthis
+   *  Specification Document(s): Section 3.1.3.6 of RFCthis
 
-9.1.10.  SPDM Raw Artefacts Claim
+9.1.10.   SPDM Challenge Claim
+
+   *  Claim Name: spdm-challenge
+
+   *  Claim Description: SPDM Challenge signature block
+
+   *  JWT Claim Name: N/A
+
+   *  Claim Key: CPA3807
+
+   *  Claim Value Type(s): map
+
+   *  Change Controller: IETF
+
+   *  Specification Document(s): Section 3.1.3.5 of RFCthis
+
+9.1.11.  SPDM Raw Artefacts Claim
 
    *  Claim Name: spdm-raw-artefacts
 
@@ -1161,9 +1327,9 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.2.3 of RFCthis
+   *  Specification Document(s): Section 3.1.3.3 of RFCthis
 
-9.1.11.  SPDM Extracted Measurement Extension Log Claim
+9.1.12.  SPDM Extracted Measurement Extension Log Claim
 
    *  Claim Name: spdm-extracted-measurement-extension-log
 
@@ -1177,7 +1343,7 @@ Table of Contents
 
    *  Change Controller: IETF
 
-   *  Specification Document(s): Section 3.1.2 of RFCthis
+   *  Specification Document(s): Section 3.1.3 of RFCthis
 
 10.  References
 
