@@ -703,6 +703,7 @@ The Veraison project's `ratsd` daemon is an example of this behaviour.
 Thank you
 Basma El Gaabouri,
 Carl Wallace,
+Dave Thaler,
 Giri Mandyam,
 {{{Ionuț Mihalcea}}},
 James Bottomley,
@@ -710,6 +711,7 @@ Jon Lange,
 Lukas Wunner,
 Michael Richardson,
 Ned Smith,
+Paul Howard,
 Roksana Golizadeh Mojarad,
 Simon Frost,
 Yogesh Deshpande
