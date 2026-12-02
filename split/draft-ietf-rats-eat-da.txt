@@ -5,10 +5,10 @@
 Remote ATtestation ProcedureS                                 M. Poirier
 Internet-Draft                                                    Linaro
 Intended status: Standards Track                             H. Birkholz
-Expires: 4 June 2027                                      Fraunhofer SIT
+Expires: 5 June 2027                                      Fraunhofer SIT
                                                               T. Fossati
                                                                   NVIDIA
-                                                         1 December 2026
+                                                         2 December 2026
 
 
             An EAT Profile for Trustworthy Device Assignment
@@ -61,7 +61,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 4 June 2027.
+   This Internet-Draft will expire on 5 June 2027.
 
 Copyright Notice
 
@@ -1552,10 +1552,11 @@ Appendix B.  Example Composite Device
 
 Acknowledgments
 
-   Thank you Basma El Gaabouri, Carl Wallace, Giri Mandyam, Ionuț
-   Mihalcea, James Bottomley, Jon Lange, Lukas Wunner, Michael
-   Richardson, Ned Smith, Roksana Golizadeh Mojarad, Simon Frost, Yogesh
-   Deshpande and Yousuf Sait for your comments and suggestions.
+   Thank you Basma El Gaabouri, Carl Wallace, Dave Thaler, Giri Mandyam,
+   Ionuț Mihalcea, James Bottomley, Jon Lange, Lukas Wunner, Michael
+   Richardson, Ned Smith, Paul Howard, Roksana Golizadeh Mojarad, Simon
+   Frost, Yogesh Deshpande and Yousuf Sait for your comments and
+   suggestions.
 
 Authors' Addresses
 
