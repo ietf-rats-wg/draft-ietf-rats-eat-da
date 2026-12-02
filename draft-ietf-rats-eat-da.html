@@ -1048,11 +1048,11 @@ svg {
 <thead><tr>
 <td class="left">Internet-Draft</td>
 <td class="center">EAT DA</td>
-<td class="right">November 2026</td>
+<td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
 <td class="left">Poirier, et al.</td>
-<td class="center">Expires 31 May 2027</td>
+<td class="center">Expires 5 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1065,12 +1065,12 @@ svg {
 <dd class="internet-draft">draft-ietf-rats-eat-da-latest</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-11-27" class="published">27 November 2026</time>
+<time datetime="2026-12-02" class="published">2 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-05-31">31 May 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-05">5 June 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1131,7 +1131,7 @@ This document defines an attestation Evidence format for DA as an EAT (Entity At
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 31 May 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 5 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1173,22 +1173,16 @@ This document defines an attestation Evidence format for DA as an EAT (Entity At
                 <p id="section-toc.1-1.3.2.1.1"><a href="#section-3.1" class="auto internal xref">3.1</a>.  <a href="#name-spdm-claims" class="internal xref">SPDM Claims</a></p>
 <ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.1">
-                    <p id="section-toc.1-1.3.2.1.2.1.1" class="keepWithNext"><a href="#section-3.1.1" class="auto internal xref">3.1.1</a>.  <a href="#name-measurements-claim" class="internal xref">Measurements Claim</a></p>
+                    <p id="section-toc.1-1.3.2.1.2.1.1" class="keepWithNext"><a href="#section-3.1.1" class="auto internal xref">3.1.1</a>.  <a href="#name-trust-models" class="internal xref">Trust Models</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.2">
-                    <p id="section-toc.1-1.3.2.1.2.2.1"><a href="#section-3.1.2" class="auto internal xref">3.1.2</a>.  <a href="#name-spdm-challenge-claim" class="internal xref">SPDM Challenge Claim</a></p>
+                    <p id="section-toc.1-1.3.2.1.2.2.1"><a href="#section-3.1.2" class="auto internal xref">3.1.2</a>.  <a href="#name-spdm-raw-claims" class="internal xref">SPDM Raw Claims</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.3">
-                    <p id="section-toc.1-1.3.2.1.2.3.1"><a href="#section-3.1.3" class="auto internal xref">3.1.3</a>.  <a href="#name-certificate-claims" class="internal xref">Certificate Claims</a></p>
+                    <p id="section-toc.1-1.3.2.1.2.3.1"><a href="#section-3.1.3" class="auto internal xref">3.1.3</a>.  <a href="#name-spdm-extracted-claims" class="internal xref">SPDM Extracted Claims</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.4">
-                    <p id="section-toc.1-1.3.2.1.2.4.1"><a href="#section-3.1.4" class="auto internal xref">3.1.4</a>.  <a href="#name-tdisp-device-interface-repo" class="internal xref">TDISP Device Interface Report</a></p>
-</li>
-                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.5">
-                    <p id="section-toc.1-1.3.2.1.2.5.1"><a href="#section-3.1.5" class="auto internal xref">3.1.5</a>.  <a href="#name-negotiated-state-preamble-v" class="internal xref">Negotiated State Preamble (Version, Capabilities and Algorithms)</a></p>
-</li>
-                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1.2.6">
-                    <p id="section-toc.1-1.3.2.1.2.6.1"><a href="#section-3.1.6" class="auto internal xref">3.1.6</a>.  <a href="#name-submodule-naming" class="internal xref">Submodule Naming</a></p>
+                    <p id="section-toc.1-1.3.2.1.2.4.1"><a href="#section-3.1.4" class="auto internal xref">3.1.4</a>.  <a href="#name-submodule-naming" class="internal xref">Submodule Naming</a></p>
 </li>
                 </ul>
 </li>
@@ -1241,6 +1235,11 @@ This document defines an attestation Evidence format for DA as an EAT (Entity At
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7">
             <p id="section-toc.1-1.7.1"><a href="#section-7" class="auto internal xref">7</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7.2.1">
+                <p id="section-toc.1-1.7.2.1.1"><a href="#section-7.1" class="auto internal xref">7.1</a>.  <a href="#name-extracted-claims" class="internal xref">Extracted Claims</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.8">
             <p id="section-toc.1-1.8.1"><a href="#section-8" class="auto internal xref">8</a>.  <a href="#name-privacy-considerations" class="internal xref">Privacy Considerations</a></p>
@@ -1252,7 +1251,7 @@ This document defines an attestation Evidence format for DA as an EAT (Entity At
                 <p id="section-toc.1-1.9.2.1.1"><a href="#section-9.1" class="auto internal xref">9.1</a>.  <a href="#name-new-cwt-claims-registration" class="internal xref">New CWT Claims Registrations</a></p>
 <ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.1">
-                    <p id="section-toc.1-1.9.2.1.2.1.1"><a href="#section-9.1.1" class="auto internal xref">9.1.1</a>.  <a href="#name-spdm-measurements-claim" class="internal xref">SPDM Measurements Claim</a></p>
+                    <p id="section-toc.1-1.9.2.1.2.1.1"><a href="#section-9.1.1" class="auto internal xref">9.1.1</a>.  <a href="#name-spdm-extracted-measurements" class="internal xref">SPDM Extracted Measurements Claim</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.2">
                     <p id="section-toc.1-1.9.2.1.2.2.1"><a href="#section-9.1.2" class="auto internal xref">9.1.2</a>.  <a href="#name-spdm-certificates-claim" class="internal xref">SPDM Certificates Claim</a></p>
@@ -1267,10 +1266,25 @@ This document defines an attestation Evidence format for DA as an EAT (Entity At
                     <p id="section-toc.1-1.9.2.1.2.5.1"><a href="#section-9.1.5" class="auto internal xref">9.1.5</a>.  <a href="#name-pcie-legacy-device-binary-c" class="internal xref">PCIe Legacy Device Binary Claim</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.6">
-                    <p id="section-toc.1-1.9.2.1.2.6.1"><a href="#section-9.1.6" class="auto internal xref">9.1.6</a>.  <a href="#name-spdm-challenge-claim-2" class="internal xref">SPDM Challenge Claim</a></p>
+                    <p id="section-toc.1-1.9.2.1.2.6.1"><a href="#section-9.1.6" class="auto internal xref">9.1.6</a>.  <a href="#name-spdm-raw-measurements-claim" class="internal xref">SPDM Raw Measurements Claim</a></p>
 </li>
                   <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.7">
-                    <p id="section-toc.1-1.9.2.1.2.7.1"><a href="#section-9.1.7" class="auto internal xref">9.1.7</a>.  <a href="#name-tdisp-device-interface-repor" class="internal xref">TDISP Device Interface Report</a></p>
+                    <p id="section-toc.1-1.9.2.1.2.7.1"><a href="#section-9.1.7" class="auto internal xref">9.1.7</a>.  <a href="#name-spdm-certificate-chain-clai" class="internal xref">SPDM Certificate Chain Claim</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.8">
+                    <p id="section-toc.1-1.9.2.1.2.8.1"><a href="#section-9.1.8" class="auto internal xref">9.1.8</a>.  <a href="#name-spdm-raw-measurement-extens" class="internal xref">SPDM Raw Measurement Extension Log Claim</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.9">
+                    <p id="section-toc.1-1.9.2.1.2.9.1"><a href="#section-9.1.9" class="auto internal xref">9.1.9</a>.  <a href="#name-tdisp-device-interface-repor" class="internal xref">TDISP Device Interface Report</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.10">
+                    <p id="section-toc.1-1.9.2.1.2.10.1"><a href="#section-9.1.10" class="auto internal xref">9.1.10</a>. <a href="#name-spdm-challenge-claim-2" class="internal xref">SPDM Challenge Claim</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.11">
+                    <p id="section-toc.1-1.9.2.1.2.11.1"><a href="#section-9.1.11" class="auto internal xref">9.1.11</a>. <a href="#name-spdm-raw-artefacts-claim" class="internal xref">SPDM Raw Artefacts Claim</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1.2.12">
+                    <p id="section-toc.1-1.9.2.1.2.12.1"><a href="#section-9.1.12" class="auto internal xref">9.1.12</a>. <a href="#name-spdm-extracted-measurement-" class="internal xref">SPDM Extracted Measurement Extension Log Claim</a></p>
 </li>
                 </ul>
 </li>
@@ -1458,7 +1472,7 @@ If satisfied, it would then repackage the sub-Attester claims in the format defi
 In other words, the lead Attester would use the framework and claims defined in this document to create Attestation Results.
 In this sense, DAT can be considered to provide both an Attestation Result format and an Evidence format.
 Generally, the distinction between Evidence and Attestation Results, when applied to Conceptual Messages generated by a composite device, may not always be completely transparent to the receiver.
-Note that when using CMW <span>[<a href="#I-D.ietf-rats-msg-wrap" class="cite xref">I-D.ietf-rats-msg-wrap</a>]</span> to wrap the collected claims, the <code>ind</code> field could be used to refine the Conceptual Message type expressed by the EAT media type <span>[<a href="#RFC9782" class="cite xref">RFC9782</a>]</span>.<a href="#section-1-8" class="pilcrow">¶</a></p>
+Note that when using CMW <span>[<a href="#RFC9999" class="cite xref">RFC9999</a>]</span> to wrap the collected claims, the <code>ind</code> field could be used to refine the Conceptual Message type expressed by the EAT media type <span>[<a href="#RFC9782" class="cite xref">RFC9782</a>]</span>.<a href="#section-1-8" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="conventions-and-definitions">
@@ -1486,8 +1500,8 @@ A DAT consists of an EAT profile identifier, a nonce and an EAT submodule (<span
 Each individual submodule is the combination of a device name and a standard claims-set based on the bus or protocol the device supports.
 The syntax of the device name depends on the type of bus or protocol used.
 Each name consists of two parts joined by a colon: a namespace and a bus-specific name.
-See <a href="#spdm-submod-name" class="auto internal xref">Section 3.1.6</a> for SPDM devices, and <a href="#pcie-legacy-submod-name" class="auto internal xref">Section 3.2.1</a> for legacy PCIe devices.
-As previously mentioned, this draft currently defines the claims-set for SPDM compliant devices and PCIe legacy devices that do not support the SPDM protocol.
+See <a href="#spdm-submod-name" class="auto internal xref">Section 3.1.4</a> for SPDM devices, and <a href="#pcie-legacy-submod-name" class="auto internal xref">Section 3.2.1</a> for legacy PCIe devices.
+As previously mentioned, this draft currently defines the claims-sets (raw and extracted) for SPDM compliant devices and PCIe legacy devices that do not support the SPDM protocol.
 Careful consideration was also given to the overall design in order to leave room for future expansion.<a href="#section-3-1" class="pilcrow">¶</a></p>
 <div class="lang-cddl sourcecode" id="section-3-2">
 <pre>
@@ -1501,7 +1515,8 @@ dat = {
 
 device-name = text
 
-$device-claims-set /= spdm-claims
+$device-claims-set /= spdm-raw-claims
+$device-claims-set /= spdm-extracted-claims
 $device-claims-set /= pcie-legacy-claims
 </pre><a href="#section-3-2" class="pilcrow">¶</a>
 </div>
@@ -1510,66 +1525,287 @@ $device-claims-set /= pcie-legacy-claims
         <h3 id="name-spdm-claims">
 <a href="#section-3.1" class="section-number selfRef">3.1. </a><a href="#name-spdm-claims" class="section-name selfRef">SPDM Claims</a>
         </h3>
-<p id="section-3.1-1">A SPDM claim instance is expected to be present for each SPDM compatible device to be attested.
-Each instance consists of a measurements section, a certificates section, or both.
-These can be supplemented with two additional sections: (1) a challenge for Component Mesaurement and Authentication (CMA) scenarios and (2) a device interface report that contains information from the TEE Device Information Security Protocol (TDISP) Device Interface Report (see Chapter 11 of <span>[<a href="#PCIe" class="cite xref">PCIe</a>]</span>).
-A challenge needs certificate information from the certificate section and as such, can only be present if certificates are included in the SPDM artifacts.
-TDISP messages are embedded in the VENDOR_DEFINED_REQUEST and VENDOR_DEFINED_RESPONSE messages of the SPDM protocol.
-Optionally, the Negotiated State preamble (version, capabilities and algorithms) bytes can be included to present the full negotiated state between the SPDM requester and responder.<a href="#section-3.1-1" class="pilcrow">¶</a></p>
-<div class="lang-cddl sourcecode" id="section-3.1-2">
+<p id="section-3.1-1">A claims-set is expected to be present for each SPDM compatible device to be attested.
+SPDM claims come in two flavours, each with its own EAT profile identifier and claims-set:<a href="#section-3.1-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-3.1-2.1">
+            <p id="section-3.1-2.1.1">Raw claims (<a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a>) carry a verbatim transcript of the relevant SPDM message exchanges, each carried in a dedicated claim.
+They target Verifiers that want to re-check the protocol run, including the device's signature, which covers the nonce supplied by the Verifier.<a href="#section-3.1-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-3.1-2.2">
+            <p id="section-3.1-2.2.1">Extracted claims (<a href="#spdm-extracted-claims" class="auto internal xref">Section 3.1.3</a>) carry a synthesised, yet faithful, view of the core properties of the device: its identity and the state of its firmware and configuration.
+They target Verifiers that only need identity and state, and benefit from simpler appraisal logic.<a href="#section-3.1-2.2.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-3.1-3">Typically (see <a href="#fig-spdm-flow" class="auto internal xref">Figure 2</a>), an Evidence Collector obtains the SPDM artefacts from the device and emits raw claims.
+An Evidence Extractor can then turn the raw claims into extracted claims.
+A Lead Attester can forward raw claims or extracted claims to the Verifier.
+Extracted claims can optionally carry the raw artefacts they were derived from (<a href="#spdm-raw-artefacts" class="auto internal xref">Section 3.1.3.3</a>).<a href="#section-3.1-3" class="pilcrow">¶</a></p>
+<span id="name-spdm-collection-extraction-"></span><div id="fig-spdm-flow">
+<figure id="figure-2">
+          <div id="section-3.1-4.1">
+            <div class="alignCenter art-svg artwork" id="section-3.1-4.1.1">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="480" width="504" viewBox="0 0 504 480" class="diagram" text-anchor="middle" font-family="monospace" font-size="13px" stroke-linecap="round">
+                <path d="M 8,304 L 8,352" fill="none" stroke="black"></path>
+                <path d="M 48,176 L 48,288" fill="none" stroke="black"></path>
+                <path d="M 88,304 L 88,352" fill="none" stroke="black"></path>
+                <path d="M 136,144 L 136,176" fill="none" stroke="black"></path>
+                <path d="M 136,224 L 136,256" fill="none" stroke="black"></path>
+                <path d="M 136,320 L 136,352" fill="none" stroke="black"></path>
+                <path d="M 136,432 L 136,464" fill="none" stroke="black"></path>
+                <path d="M 200,72 L 200,144" fill="none" stroke="black"></path>
+                <path d="M 200,184 L 200,224" fill="none" stroke="black"></path>
+                <path d="M 200,264 L 200,320" fill="none" stroke="black"></path>
+                <path d="M 200,360 L 200,432" fill="none" stroke="black"></path>
+                <path d="M 264,144 L 264,176" fill="none" stroke="black"></path>
+                <path d="M 280,432 L 280,464" fill="none" stroke="black"></path>
+                <path d="M 304,224 L 304,256" fill="none" stroke="black"></path>
+                <path d="M 304,320 L 304,352" fill="none" stroke="black"></path>
+                <path d="M 328,176 L 328,232" fill="none" stroke="black"></path>
+                <path d="M 328,248 L 328,320" fill="none" stroke="black"></path>
+                <path d="M 360,128 L 360,176" fill="none" stroke="black"></path>
+                <path d="M 384,224 L 384,272" fill="none" stroke="black"></path>
+                <path d="M 424,176 L 424,208" fill="none" stroke="black"></path>
+                <path d="M 464,224 L 464,272" fill="none" stroke="black"></path>
+                <path d="M 496,128 L 496,176" fill="none" stroke="black"></path>
+                <path d="M 152,32 L 248,32" fill="none" stroke="black"></path>
+                <path d="M 152,64 L 248,64" fill="none" stroke="black"></path>
+                <path d="M 8,110 L 192,110" fill="none" stroke="black"></path>
+                <path d="M 8,114 L 192,114" fill="none" stroke="black"></path>
+                <path d="M 208,110 L 496,110" fill="none" stroke="black"></path>
+                <path d="M 208,114 L 496,114" fill="none" stroke="black"></path>
+                <path d="M 360,128 L 496,128" fill="none" stroke="black"></path>
+                <path d="M 136,144 L 264,144" fill="none" stroke="black"></path>
+                <path d="M 64,160 L 128,160" fill="none" stroke="black"></path>
+                <path d="M 272,160 L 312,160" fill="none" stroke="black"></path>
+                <path d="M 136,176 L 264,176" fill="none" stroke="black"></path>
+                <path d="M 360,176 L 496,176" fill="none" stroke="black"></path>
+                <path d="M 400,208 L 448,208" fill="none" stroke="black"></path>
+                <path d="M 136,224 L 304,224" fill="none" stroke="black"></path>
+                <path d="M 304,240 L 376,240" fill="none" stroke="black"></path>
+                <path d="M 400,240 L 448,240" fill="none" stroke="black"></path>
+                <path d="M 136,256 L 304,256" fill="none" stroke="black"></path>
+                <path d="M 24,288 L 72,288" fill="none" stroke="black"></path>
+                <path d="M 400,288 L 448,288" fill="none" stroke="black"></path>
+                <path d="M 24,320 L 72,320" fill="none" stroke="black"></path>
+                <path d="M 136,320 L 304,320" fill="none" stroke="black"></path>
+                <path d="M 96,336 L 136,336" fill="none" stroke="black"></path>
+                <path d="M 304,336 L 312,336" fill="none" stroke="black"></path>
+                <path d="M 136,352 L 304,352" fill="none" stroke="black"></path>
+                <path d="M 24,368 L 72,368" fill="none" stroke="black"></path>
+                <path d="M 8,398 L 192,398" fill="none" stroke="black"></path>
+                <path d="M 8,402 L 192,402" fill="none" stroke="black"></path>
+                <path d="M 208,398 L 496,398" fill="none" stroke="black"></path>
+                <path d="M 208,402 L 496,402" fill="none" stroke="black"></path>
+                <path d="M 136,432 L 280,432" fill="none" stroke="black"></path>
+                <path d="M 136,464 L 280,464" fill="none" stroke="black"></path>
+                <path d="M 152,32 C 143.16936,32 136,39.16936 136,48" fill="none" stroke="black"></path>
+                <path d="M 248,32 C 256.83064,32 264,39.16936 264,48" fill="none" stroke="black"></path>
+                <path d="M 152,64 C 143.16936,64 136,56.83064 136,48" fill="none" stroke="black"></path>
+                <path d="M 248,64 C 256.83064,64 264,56.83064 264,48" fill="none" stroke="black"></path>
+                <path d="M 64,160 C 55.16936,160 48,167.16936 48,176" fill="none" stroke="black"></path>
+                <path d="M 312,160 C 320.83064,160 328,167.16936 328,176" fill="none" stroke="black"></path>
+                <path d="M 400,208 C 391.16936,208 384,215.16936 384,224" fill="none" stroke="black"></path>
+                <path d="M 448,208 C 456.83064,208 464,215.16936 464,224" fill="none" stroke="black"></path>
+                <path d="M 400,240 C 391.16936,240 384,232.83064 384,224" fill="none" stroke="black"></path>
+                <path d="M 448,240 C 456.83064,240 464,232.83064 464,224" fill="none" stroke="black"></path>
+                <path d="M 24,288 C 15.16936,288 8,295.16936 8,304" fill="none" stroke="black"></path>
+                <path d="M 72,288 C 80.83064,288 88,295.16936 88,304" fill="none" stroke="black"></path>
+                <path d="M 400,288 C 391.16936,288 384,280.83064 384,272" fill="none" stroke="black"></path>
+                <path d="M 448,288 C 456.83064,288 464,280.83064 464,272" fill="none" stroke="black"></path>
+                <path d="M 24,320 C 15.16936,320 8,312.83064 8,304" fill="none" stroke="black"></path>
+                <path d="M 72,320 C 80.83064,320 88,312.83064 88,304" fill="none" stroke="black"></path>
+                <path d="M 312,336 C 320.83064,336 328,328.83064 328,320" fill="none" stroke="black"></path>
+                <path d="M 24,368 C 15.16936,368 8,360.83064 8,352" fill="none" stroke="black"></path>
+                <path d="M 72,368 C 80.83064,368 88,360.83064 88,352" fill="none" stroke="black"></path>
+                <polygon class="arrowhead" points="384,240 372,234.4 372,245.6" fill="black" transform="rotate(0,376,240)"></polygon>
+                <path class="jump" d="M 328,248 C 334,248 334,232 328,232" fill="none" stroke="black"></path>
+                <polygon class="arrowhead" points="280,160 268,154.4 268,165.6" fill="black" transform="rotate(180,272,160)"></polygon>
+                <polygon class="arrowhead" points="208,360 196,354.4 196,365.6" fill="black" transform="rotate(270,200,360)"></polygon>
+                <polygon class="arrowhead" points="208,264 196,258.4 196,269.6" fill="black" transform="rotate(270,200,264)"></polygon>
+                <polygon class="arrowhead" points="208,184 196,178.4 196,189.6" fill="black" transform="rotate(270,200,184)"></polygon>
+                <polygon class="arrowhead" points="208,72 196,66.4 196,77.6" fill="black" transform="rotate(270,200,72)"></polygon>
+                <polygon class="arrowhead" points="136,160 124,154.4 124,165.6" fill="black" transform="rotate(0,128,160)"></polygon>
+                <polygon class="arrowhead" points="104,336 92,330.4 92,341.6" fill="black" transform="rotate(180,96,336)"></polygon>
+                <g class="text">
+                  <text x="180" y="52">Verifier</text>
+                  <text x="224" y="52">/</text>
+                  <text x="244" y="52">RP</text>
+                  <text x="244" y="100">raw/extr</text>
+                  <text x="296" y="148">raw</text>
+                  <text x="396" y="148">Secret</text>
+                  <text x="456" y="148">Release</text>
+                  <text x="164" y="164">Lead</text>
+                  <text x="220" y="164">Attester</text>
+                  <text x="396" y="164">Policy</text>
+                  <text x="448" y="164">(PCR)</text>
+                  <text x="228" y="212">extr</text>
+                  <text x="72" y="228">log</text>
+                  <text x="72" y="244">raw</text>
+                  <text x="180" y="244">Evidence</text>
+                  <text x="256" y="244">Extractor</text>
+                  <text x="356" y="260">extr</text>
+                  <text x="424" y="260">Sealing</text>
+                  <text x="408" y="276">Log</text>
+                  <text x="224" y="292">raw</text>
+                  <text x="40" y="340">Event</text>
+                  <text x="180" y="340">Evidence</text>
+                  <text x="256" y="340">Collector</text>
+                  <text x="32" y="356">Log</text>
+                  <text x="112" y="356">raw</text>
+                  <text x="228" y="388">SPDM</text>
+                  <text x="172" y="452">Device</text>
+                  <text x="236" y="452">Attester</text>
+                </g>
+              </svg><a href="#section-3.1-4.1.1" class="pilcrow">¶</a>
+</div>
+</div>
+<figcaption><a href="#figure-2" class="selfRef">Figure 2</a>:
+<a href="#name-spdm-collection-extraction-" class="selfRef">SPDM Collection/Extraction Flows</a>
+          </figcaption></figure>
+</div>
+<p id="section-3.1-5">A DAT <span class="bcp14">MUST NOT</span> contain both a raw and an extracted claims-set for the same device.
+An Attester that needs to convey both forms for a device uses the extracted claims-set and includes the raw artefacts in it (<a href="#spdm-raw-artefacts" class="auto internal xref">Section 3.1.3.3</a>).<a href="#section-3.1-5" class="pilcrow">¶</a></p>
+<div id="spdm-trust-models">
+<section id="section-3.1.1">
+          <h4 id="name-trust-models">
+<a href="#section-3.1.1" class="section-number selfRef">3.1.1. </a><a href="#name-trust-models" class="section-name selfRef">Trust Models</a>
+          </h4>
+<p id="section-3.1.1-1">Raw and extracted claims reflect different trust relationships between the Verifier (or Relying Party) and the Lead Attester.<a href="#section-3.1.1-1" class="pilcrow">¶</a></p>
+<p id="section-3.1.1-2">Extracted claims assume that the Lead Attester is trusted.
+The Lead Attester, possibly acting as an internal Verifier (<span><a href="https://rfc-editor.org/rfc/rfc9334#section-3.4" class="relref">Section 3.4</a> of [<a href="#RFC9334" class="cite xref">RFC9334</a>]</span>), has interacted with the device, validated what it received (e.g., checked the device's signature and the certificate chain), and vouches for the result by signing the DAT with its own key.
+The Verifier (or Relying Party) relies on that signature to establish the authenticity of the extracted claims.
+It has no visibility into the exchange between the Lead Attester and the device.<a href="#section-3.1.1-2" class="pilcrow">¶</a></p>
+<p id="section-3.1.1-3">Raw claims assume that the Lead Attester is not trusted.
+The Lead Attester only relays the SPDM artefacts, and the Verifier (or Relying Party) wants, in effect, to talk directly to the device.
+To this end, the Verifier supplies a nonce that the Lead Attester forwards to the device, and verifies the signature that the device generates over the resulting transcript, using the certificate chain conveyed in the claims-set.
+Freshness and authenticity are thus established between the Verifier and the device, regardless of the Lead Attester.<a href="#section-3.1.1-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="spdm-raw-claims">
+<section id="section-3.1.2">
+          <h4 id="name-spdm-raw-claims">
+<a href="#section-3.1.2" class="section-number selfRef">3.1.2. </a><a href="#name-spdm-raw-claims" class="section-name selfRef">SPDM Raw Claims</a>
+          </h4>
+<p id="section-3.1.2-1">The raw claims-set conveys the SPDM artefacts as opaque byte strings, without interpreting its content.
+It consists of:<a href="#section-3.1.2-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-3.1.2-2.1">
+              <p id="section-3.1.2-2.1.1"><code>vca</code>: the Negotiated State Preamble, i.e., the concatenation of messages GET_VERSION, VERSION, GET_CAPABILITIES, CAPABILITIES, NEGOTIATE_ALGORITHMS, and ALGORITHMS last exchanged between the SPDM Requester and Responder.
+It conveys the full negotiated state (version, capabilities and algorithms).<a href="#section-3.1.2-2.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.2-2.2">
+              <p id="section-3.1.2-2.2.1"><code>raw-measurements</code> (optional): the transcript of the GET_MEASUREMENTS requests and MEASUREMENTS responses.
+It is absent if the device does not support measurements (see the MEAS_CAP field in the CAPABILITIES response of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>).
+Since the transcript includes the nonces and the signature generated by the device, a Verifier can check the signature, and thus freshness, by itself.<a href="#section-3.1.2-2.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.2-2.3">
+              <p id="section-3.1.2-2.3.1"><code>certificate-chain</code>: the certificates provided by the device, in the format defined in <a href="#spdm-certificates" class="auto internal xref">Section 3.1.3.2</a>.<a href="#section-3.1.2-2.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.2-2.4">
+              <p id="section-3.1.2-2.4.1"><code>raw-measurement-extension-log</code> (optional): the Measurement Extension Log (MEL), as defined in <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>, either inlined as a byte string or detached (<a href="#mel-detached" class="auto internal xref">Section 3.1.3.4</a>).<a href="#section-3.1.2-2.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.2-2.5">
+              <p id="section-3.1.2-2.5.1"><code>challenge</code> (optional): the signature block of the CHALLENGE_AUTH exchange (<a href="#spdm-challenge" class="auto internal xref">Section 3.1.3.5</a>).<a href="#section-3.1.2-2.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.2-2.6">
+              <p id="section-3.1.2-2.6.1"><code>tdisp-device-interface-report</code> (optional): the TDISP Device Interface Report (<a href="#interface-report" class="auto internal xref">Section 3.1.3.6</a>).<a href="#section-3.1.2-2.6.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+<div class="lang-cddl sourcecode" id="section-3.1.2-3">
 <pre>
-spdm-claims = {
-  &amp;(eat_profile: 265) =&gt; "tag:linaro.org,2025:device-spdm#1.0.0"
-  spdm-artefacts
-  ? &amp;(vca: 3804) =&gt; bytes
+=============== NOTE: '\' line wrapping per RFC 8792 ================
+
+spdm-raw-claims = {
+  &amp;(eat_profile: 265) =&gt; "tag:ietf.org,2026:eat/da/spdm-raw#1.0"
+  vca-claim
+  ? &amp;(raw-measurements: 3809) =&gt; bytes   ; GET_MEASUREMENTS / \
+                                              MEASUREMENTS transcript
+  ? challenge-claim
+  &amp;(certificate-chain: 3810) =&gt; spdm-certificates
+  ? &amp;(raw-measurement-extension-log: 3811) =&gt; bytes / mel-detached
+  ? tdisp-claim
 }
 
-spdm-artefacts //= (
-  &amp;(measurements: 3802) =&gt; spdm-measurements
-  &amp;(certificates: 3803) =&gt; spdm-certificates
-  ? &amp;(challenge: 3807) =&gt; spdm-signature
-  ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface-report
-)
+</pre><a href="#section-3.1.2-3" class="pilcrow">¶</a>
+</div>
+</section>
+</div>
+<div id="spdm-extracted-claims">
+<section id="section-3.1.3">
+          <h4 id="name-spdm-extracted-claims">
+<a href="#section-3.1.3" class="section-number selfRef">3.1.3. </a><a href="#name-spdm-extracted-claims" class="section-name selfRef">SPDM Extracted Claims</a>
+          </h4>
+<p id="section-3.1.3-1">The extracted claims-set conveys information that has been parsed out of the SPDM artefacts.
+It consists of:<a href="#section-3.1.3-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-3.1.3-2.1">
+              <p id="section-3.1.3-2.1.1"><code>extracted-measurements</code> (optional): the measurements (<a href="#spdm-measurements" class="auto internal xref">Section 3.1.3.1</a>).
+It is absent if the device does not support measurements (see the MEAS_CAP field in the CAPABILITIES response of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>).<a href="#section-3.1.3-2.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.3-2.2">
+              <p id="section-3.1.3-2.2.1"><code>certificates</code>: the certificates (<a href="#spdm-certificates" class="auto internal xref">Section 3.1.3.2</a>), from which the identity of the device is derived.<a href="#section-3.1.3-2.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.3-2.3">
+              <p id="section-3.1.3-2.3.1"><code>raw-artefacts</code> (optional): the raw transcripts from which the claims above were extracted (<a href="#spdm-raw-artefacts" class="auto internal xref">Section 3.1.3.3</a>).<a href="#section-3.1.3-2.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.3-2.4">
+              <p id="section-3.1.3-2.4.1"><code>extracted-measurement-extension-log</code> (optional): the Measurement Extension Log, either inlined or detached (<a href="#mel-detached" class="auto internal xref">Section 3.1.3.4</a>).
+The inlined form (<code>mel-data</code>) carries, together with the log itself, the metadata needed to interpret it that would otherwise be found in the VCA: the selected MEL specification (<code>mel-specification-sel</code>) and the selected measurement specification (<code>measurement-specification-sel</code>).<a href="#section-3.1.3-2.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-3.1.3-2.5">
+              <p id="section-3.1.3-2.5.1"><code>tdisp-device-interface-report</code> (optional): the TDISP Device Interface Report (<a href="#interface-report" class="auto internal xref">Section 3.1.3.6</a>).<a href="#section-3.1.3-2.5.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+<div class="lang-cddl sourcecode" id="section-3.1.3-3">
+<pre>
+=============== NOTE: '\' line wrapping per RFC 8792 ================
 
-spdm-artefacts //= (
-  &amp;(measurements: 3802) =&gt; spdm-measurements
-  ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface-report
-)
-
-spdm-artefacts //= (
+spdm-extracted-claims = {
+  &amp;(eat_profile: 265) =&gt; "tag:ietf.org,2026:eat/da/spdm-extracted#1.\
+                                                                   0"
+  ? &amp;(extracted-measurements: 3802) =&gt; spdm-measurements
   &amp;(certificates: 3803) =&gt; spdm-certificates
-  ? &amp;(challenge: 3807) =&gt; spdm-signature
-  ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface-report
-)
-</pre><a href="#section-3.1-2" class="pilcrow">¶</a>
+  ? &amp;(raw-artefacts: 3812) =&gt; spdm-raw-artefacts
+  ? &amp;(extracted-measurement-extension-log: 3813) =&gt; mel-data / mel-\
+                                                             detached
+  ? tdisp-claim
+}
+
+; Raw transcripts, e.g., for debugging
+spdm-raw-artefacts = {
+  ? vca-claim
+  ? &amp;(raw-measurements: 3809) =&gt; bytes
+  ? challenge-claim
+}
+
+</pre><a href="#section-3.1.3-3" class="pilcrow">¶</a>
 </div>
 <div id="spdm-measurements">
-<section id="section-3.1.1">
-          <h4 id="name-measurements-claim">
-<a href="#section-3.1.1" class="section-number selfRef">3.1.1. </a><a href="#name-measurements-claim" class="section-name selfRef">Measurements Claim</a>
-          </h4>
-<p id="section-3.1.1-1">The SPDM specification reserves measurement indexes between 240 and 255, leaving space for 239 measurements per device.
-The entire measurement log is optionally signed by the certificate populated in one of the 8 certificate slots.
-It should be noted that measurements formalized herein follow the DMTF measurement specification (see Table 55 of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>).<a href="#section-3.1.1-1" class="pilcrow">¶</a></p>
-<div class="lang-cddl sourcecode" id="section-3.1.1-2">
+<section id="section-3.1.3.1">
+            <h5 id="name-measurements-claim">
+<a href="#section-3.1.3.1" class="section-number selfRef">3.1.3.1. </a><a href="#name-measurements-claim" class="section-name selfRef">Measurements Claim</a>
+            </h5>
+<p id="section-3.1.3.1-1">The SPDM specification reserves measurement indexes between 240 and 255, leaving space for 239 measurements per device.
+It should be noted that measurements formalized herein follow the DMTF measurement specification (see Table 55 of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>).<a href="#section-3.1.3.1-1" class="pilcrow">¶</a></p>
+<div class="lang-cddl sourcecode" id="section-3.1.3.1-2">
 <pre>
 spdm-measurements = {
   + block-id =&gt; spdm-measurement
-  ? "signature" =&gt; spdm-signature
 }
 
 block-id = 1..239
-</pre><a href="#section-3.1.1-2" class="pilcrow">¶</a>
+</pre><a href="#section-3.1.3.1-2" class="pilcrow">¶</a>
 </div>
 <div id="measurement">
-<section id="section-3.1.1.1">
-            <h5 id="name-measurement">
-<a href="#section-3.1.1.1" class="section-number selfRef">3.1.1.1. </a><a href="#name-measurement" class="section-name selfRef">Measurement</a>
-            </h5>
-<p id="section-3.1.1.1-1">SPDM measurements start with a component type that reflects one of the 10 categories defined by the SPDM specification.
+<section id="section-3.1.3.1.1">
+              <h6 id="name-measurement">
+<a href="#section-3.1.3.1.1" class="section-number selfRef">3.1.3.1.1. </a><a href="#name-measurement" class="section-name selfRef">Measurement</a>
+              </h6>
+<p id="section-3.1.3.1.1-1">SPDM measurements start with a component type that reflects one of the 10 categories defined by the SPDM specification.
 Following is the measurement itself represented by either a raw bitstream or a digest.
-The size of the digest value is derived from the measurement hash algorithm conveyed by the SPDM ALGORITHMS message response.<a href="#section-3.1.1.1-1" class="pilcrow">¶</a></p>
-<div class="lang-cddl sourcecode" id="section-3.1.1.1-2">
+The size of the digest value is derived from the measurement hash algorithm conveyed by the SPDM ALGORITHMS message response.<a href="#section-3.1.3.1.1-1" class="pilcrow">¶</a></p>
+<div class="lang-cddl sourcecode" id="section-3.1.3.1.1-2">
 <pre>
 spdm-measurement = {
   &amp;(component-type: 1) =&gt; component-type
@@ -1598,22 +1834,85 @@ digest = [
   alg: uint / text
   val: bytes
 ]
-</pre><a href="#section-3.1.1.1-2" class="pilcrow">¶</a>
+</pre><a href="#section-3.1.3.1.1-2" class="pilcrow">¶</a>
 </div>
 </section>
 </div>
+</section>
+</div>
+<div id="spdm-certificates">
+<section id="section-3.1.3.2">
+            <h5 id="name-certificate-claims">
+<a href="#section-3.1.3.2" class="section-number selfRef">3.1.3.2. </a><a href="#name-certificate-claims" class="section-name selfRef">Certificate Claims</a>
+            </h5>
+<p id="section-3.1.3.2-1">According to the specification, SPDM compliant devices should support at most 8 slots, with slot 0 populated by default.
+Slot 0 <span class="bcp14">SHALL</span> contain a certificate chain that follows the Device certificate model or the Alias certificate model.
+Regardless of the certificate model used, a certificate chain comprises one or more DER-encoded X.509 v3 certificates <span>[<a href="#RFC5280" class="cite xref">RFC5280</a>]</span>.
+The certificates <span class="bcp14">MUST</span> be concatenated with no intermediate padding.
+As described in paragraph 355 of Section 10.6.1 of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>, the certificates in the chain are sorted in descending order, with the end-entity certificate (also known as the "leaf") appearing last.
+According to the same paragraph, a trust anchor may appear as the first certificate in the chain.
+If so, it should not be used to validate the chain without first confirming its presence in a trust anchor store.<a href="#section-3.1.3.2-1" class="pilcrow">¶</a></p>
+<div class="lang-cddl sourcecode" id="section-3.1.3.2-2">
+<pre>
+spdm-certificates = {
+  default-cert-slot =&gt; cert-chain
+  ? aux-cert-slot-1 =&gt; cert-chain
+  ? aux-cert-slot-2 =&gt; cert-chain
+  ? aux-cert-slot-3 =&gt; cert-chain
+  ? aux-cert-slot-4 =&gt; cert-chain
+  ? aux-cert-slot-5 =&gt; cert-chain
+  ? aux-cert-slot-6 =&gt; cert-chain
+  ? aux-cert-slot-7 =&gt; cert-chain
+}
+
+; ASN.1 DER-encoded certificates concatenated with no intermediate
+; padding.
+cert-chain = bytes
+
+default-cert-slot = 0
+
+aux-cert-slot-1 = 1
+aux-cert-slot-2 = 2
+aux-cert-slot-3 = 3
+aux-cert-slot-4 = 4
+aux-cert-slot-5 = 5
+aux-cert-slot-6 = 6
+aux-cert-slot-7 = 7
+</pre><a href="#section-3.1.3.2-2" class="pilcrow">¶</a>
+</div>
+</section>
+</div>
+<div id="spdm-raw-artefacts">
+<section id="section-3.1.3.3">
+            <h5 id="name-raw-artefacts-claim">
+<a href="#section-3.1.3.3" class="section-number selfRef">3.1.3.3. </a><a href="#name-raw-artefacts-claim" class="section-name selfRef">Raw Artefacts Claim</a>
+            </h5>
+<p id="section-3.1.3.3-1">The <code>raw-artefacts</code> claim carries the <code>vca</code>, <code>raw-measurements</code> and <code>challenge</code> claims defined in <a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a>, with the same semantics.
+All its members are optional.
+It is intended for debugging, and for Verifiers that want to cross-check the extracted claims against the transcript.<a href="#section-3.1.3.3-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="mel-detached">
+<section id="section-3.1.3.4">
+            <h5 id="name-detached-measurement-extens">
+<a href="#section-3.1.3.4" class="section-number selfRef">3.1.3.4. </a><a href="#name-detached-measurement-extens" class="section-name selfRef">Detached Measurement Extension Log</a>
+            </h5>
+<p id="section-3.1.3.4-1">A MEL can be conveyed detached from the claims-set, e.g., because of its size.
+In this case, the claim holds a map with a URI (<code>href</code>) from which the CBOR-encoded inlined form can be retrieved, and the digest (<code>thumbprint</code>) of that encoding, in the <code>digest</code> format of <span><a href="https://rfc-editor.org/rfc/rfc10013#section-4.2" class="relref">Section 4.2</a> of [<a href="#RFC10013" class="cite xref">RFC10013</a>]</span>.
+The Verifier <span class="bcp14">MUST</span> check the retrieved MEL against the thumbprint.<a href="#section-3.1.3.4-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="spdm-challenge">
-<section id="section-3.1.2">
-          <h4 id="name-spdm-challenge-claim">
-<a href="#section-3.1.2" class="section-number selfRef">3.1.2. </a><a href="#name-spdm-challenge-claim" class="section-name selfRef">SPDM Challenge Claim</a>
-          </h4>
-<p id="section-3.1.2-1">SPDM compliant devices can optionally support the capability to authenticate responders through the challenge-response protocol and sign measurements.
-Included in the signature are all the elements needed by a third party entity to reconstruct the original transcript or measurement log signed by the device.
-Those elements include M1 for challenge signatures or L1 for measurement signatures (see CDDL below), the combined SPDM prefix, the hash algorithm used to generate a digest of the measurement log and nonces provided by the requester and responder.
-The slot number of the leaf certificate used to sign the measurement log is also provided.<a href="#section-3.1.2-1" class="pilcrow">¶</a></p>
-<div class="breakable lang-cddl sourcecode" id="section-3.1.2-2">
+<section id="section-3.1.3.5">
+            <h5 id="name-spdm-challenge-claim">
+<a href="#section-3.1.3.5" class="section-number selfRef">3.1.3.5. </a><a href="#name-spdm-challenge-claim" class="section-name selfRef">SPDM Challenge Claim</a>
+            </h5>
+<p id="section-3.1.3.5-1">SPDM compliant devices can optionally support the capability to authenticate responders through the challenge-response protocol.
+Included in the signature are all the elements needed by a third party entity to reconstruct the original transcript signed by the device.
+Those elements include M1 for challenge signatures (see CDDL below), the combined SPDM prefix and nonces provided by the requester and responder.
+The slot number of the leaf certificate used to sign the measurement log is also provided.<a href="#section-3.1.3.5-1" class="pilcrow">¶</a></p>
+<p id="section-3.1.3.5-2">TODO(mathieu) adjust the challenge definition (i.e., we do not need L1, IIUC)<a href="#section-3.1.3.5-2" class="pilcrow">¶</a></p>
+<div class="breakable lang-cddl sourcecode" id="section-3.1.3.5-3">
 <pre>
 =============== NOTE: '\' line wrapping per RFC 8792 ================
 
@@ -1672,67 +1971,27 @@ spdm-signature = {
    &amp;(base-hash-algo: 6) =&gt; hash-algorithm-type,
    &amp;(signature: 7) =&gt; bytes
 }
-</pre><a href="#section-3.1.2-2" class="pilcrow">¶</a>
-</div>
-</section>
-</div>
-<div id="spdm-certificates">
-<section id="section-3.1.3">
-          <h4 id="name-certificate-claims">
-<a href="#section-3.1.3" class="section-number selfRef">3.1.3. </a><a href="#name-certificate-claims" class="section-name selfRef">Certificate Claims</a>
-          </h4>
-<p id="section-3.1.3-1">According to the specification, SPDM compliant devices should support at most 8 slots, with slot 0 populated by default.
-Slot 0 <span class="bcp14">SHALL</span> contain a certificate chain that follows the Device certificate model or the Alias certificate model.
-Regardless of the certificate model used, a certificate chain comprises one or more DER-encoded X.509 v3 certificates <span>[<a href="#RFC5280" class="cite xref">RFC5280</a>]</span>.
-The certificates <span class="bcp14">MUST</span> be concatenated with no intermediate padding.
-As described in paragraph 355 of Section 10.6.1 of <span>[<a href="#SPDM" class="cite xref">SPDM</a>]</span>, the certificates in the chain are sorted in descending order, with the end-entity certificate (also known as the "leaf") appearing last.
-According to the same paragraph, a trust anchor may appear as the first certificate in the chain.
-If so, it should not be used to validate the chain without first confirming its presence in a trust anchor store.<a href="#section-3.1.3-1" class="pilcrow">¶</a></p>
-<div class="lang-cddl sourcecode" id="section-3.1.3-2">
-<pre>
-spdm-certificates = {
-  default-cert-slot =&gt; cert-chain
-  ? aux-cert-slot-1 =&gt; cert-chain
-  ? aux-cert-slot-2 =&gt; cert-chain
-  ? aux-cert-slot-3 =&gt; cert-chain
-  ? aux-cert-slot-4 =&gt; cert-chain
-  ? aux-cert-slot-5 =&gt; cert-chain
-  ? aux-cert-slot-6 =&gt; cert-chain
-  ? aux-cert-slot-7 =&gt; cert-chain
-}
-
-; ASN.1 DER-encoded certificates concatenated with no intermediate
-; padding.
-cert-chain = bytes
-
-default-cert-slot = 0
-
-aux-cert-slot-1 = 1
-aux-cert-slot-2 = 2
-aux-cert-slot-3 = 3
-aux-cert-slot-4 = 4
-aux-cert-slot-5 = 5
-aux-cert-slot-6 = 6
-aux-cert-slot-7 = 7
-</pre><a href="#section-3.1.3-2" class="pilcrow">¶</a>
+</pre><a href="#section-3.1.3.5-3" class="pilcrow">¶</a>
 </div>
 </section>
 </div>
 <div id="interface-report">
-<section id="section-3.1.4">
-          <h4 id="name-tdisp-device-interface-repo">
-<a href="#section-3.1.4" class="section-number selfRef">3.1.4. </a><a href="#name-tdisp-device-interface-repo" class="section-name selfRef">TDISP Device Interface Report</a>
-          </h4>
-<p id="section-3.1.4-1">A TDISP Device Interface Report can only be obtained if the device interface has transitioned to the CONFIG_LOCK or RUN state of the TDISP state machine.
+<section id="section-3.1.3.6">
+            <h5 id="name-tdisp-device-interface-repo">
+<a href="#section-3.1.3.6" class="section-number selfRef">3.1.3.6. </a><a href="#name-tdisp-device-interface-repo" class="section-name selfRef">TDISP Device Interface Report Claim</a>
+            </h5>
+<p id="section-3.1.3.6-1">A TDISP Device Interface Report can only be obtained if the device interface has transitioned to the CONFIG_LOCK or RUN state of the TDISP state machine.
 Once in either of these states, the device's firmware ensures that modifications to the interface can't be made by an untrusted party.
-Trust in the device firmware's implemenation is imparted by its measurement and the signature it generates, both verifiable by a 3rd party entity.<a href="#section-3.1.4-1" class="pilcrow">¶</a></p>
-<p id="section-3.1.4-2">A TDISP Device Interface Report begins with various bitfields indicating the state and characteristics of the PCIe device interface.
+The claim is an optional member of both the raw and the extracted claims-sets.
+When it is present in the raw claims-set, trust in the device firmware's implementation is imparted by its measurement and by the signature that the device generates over the measurement transcript, both verifiable by a 3rd party entity.
+This statement does not apply to the extracted claims-set, which does not carry the signature.<a href="#section-3.1.3.6-1" class="pilcrow">¶</a></p>
+<p id="section-3.1.3.6-2">A TDISP Device Interface Report begins with various bitfields indicating the state and characteristics of the PCIe device interface.
 Next are 3 register fields pertaining to MSI-X (Message Signalled Interrupts), LNR (Lightweight Notification Requester) and TPH (TLP Processing Hints) capabilities.
 MMIO ranges are assigned from PCIe BAR(s) and provide information about the memory areas a device is working with.
 More information on the MMIO range bitfields and the ones defined as part of the device interface field (above) can be found in the TDISP section of the PCI Express specification.
-The last field is device-specific and optionally included to convey additional configuration information about the device.<a href="#section-3.1.4-2" class="pilcrow">¶</a></p>
-<p id="section-3.1.4-3">The <code>tdisp-device-interface-report</code> map <span class="bcp14">MUST NOT</span> be empty.<a href="#section-3.1.4-3" class="pilcrow">¶</a></p>
-<div class="lang-cddl sourcecode" id="section-3.1.4-4">
+The last field is device-specific and optionally included to convey additional configuration information about the device.<a href="#section-3.1.3.6-2" class="pilcrow">¶</a></p>
+<p id="section-3.1.3.6-3">The <code>tdisp-device-interface-report</code> map <span class="bcp14">MUST NOT</span> be empty.<a href="#section-3.1.3.6-3" class="pilcrow">¶</a></p>
+<div class="lang-cddl sourcecode" id="section-3.1.3.6-4">
 <pre>
 tdisp-device-interface-report = non-empty&lt;{
   ? &amp;(interface-info: 1) =&gt; interface-info-bits
@@ -1773,33 +2032,27 @@ range-attributes-flags = &amp;(bit0: 0,
                            bit2: 2,
                            bit3: 3,
                           )
-</pre><a href="#section-3.1.4-4" class="pilcrow">¶</a>
+</pre><a href="#section-3.1.3.6-4" class="pilcrow">¶</a>
 </div>
 </section>
 </div>
-<div id="spdm-vca">
-<section id="section-3.1.5">
-          <h4 id="name-negotiated-state-preamble-v">
-<a href="#section-3.1.5" class="section-number selfRef">3.1.5. </a><a href="#name-negotiated-state-preamble-v" class="section-name selfRef">Negotiated State Preamble (Version, Capabilities and Algorithms)</a>
-          </h4>
-<p id="section-3.1.5-1">The Negotiated State Preamble (i.e., <code>vca</code>) claim contains the concatenation of messages GET_VERSION, VERSION, GET_CAPABILITIES, CAPABILITIES, NEGOTIATE_ALGORITHMS, and ALGORITHMS last exchanged between the SPDM Requester and Responder.<a href="#section-3.1.5-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="spdm-submod-name">
-<section id="section-3.1.6">
+<section id="section-3.1.4">
           <h4 id="name-submodule-naming">
-<a href="#section-3.1.6" class="section-number selfRef">3.1.6. </a><a href="#name-submodule-naming" class="section-name selfRef">Submodule Naming</a>
+<a href="#section-3.1.4" class="section-number selfRef">3.1.4. </a><a href="#name-submodule-naming" class="section-name selfRef">Submodule Naming</a>
           </h4>
-<p id="section-3.1.6-1">The namespace used for SPDM submodules is "spdm".<a href="#section-3.1.6-1" class="pilcrow">¶</a></p>
-<p id="section-3.1.6-2">The name associated with an SPDM submodule is extracted from the leaf certificate of the relevant device.<a href="#section-3.1.6-2" class="pilcrow">¶</a></p>
+<p id="section-3.1.4-1">The namespace used for SPDM submodules is "spdm".<a href="#section-3.1.4-1" class="pilcrow">¶</a></p>
+<p id="section-3.1.4-2">The name associated with an SPDM submodule is extracted from the leaf certificate of the relevant device.<a href="#section-3.1.4-2" class="pilcrow">¶</a></p>
 <ul class="normal">
-<li class="normal" id="section-3.1.6-3.1">
-              <p id="section-3.1.6-3.1.1">If the leaf certificate contains a Subject Alternative Name of type DMTFOtherName, the submodule name is the value contained in <code>ub-DMTF-device-info</code>.
-For example: "spdm:ACME:WIDGET:0123456789".<a href="#section-3.1.6-3.1.1" class="pilcrow">¶</a></p>
+<li class="normal" id="section-3.1.4-3.1">
+              <p id="section-3.1.4-3.1.1">If the leaf certificate contains a Subject Alternative Name of type DMTFOtherName, the submodule name is the value contained in <code>ub-DMTF-device-info</code>.
+For example: "spdm:ACME:WIDGET:0123456789".<a href="#section-3.1.4-3.1.1" class="pilcrow">¶</a></p>
 </li>
-            <li class="normal" id="section-3.1.6-3.2">
-              <p id="section-3.1.6-3.2.1">Otherwise, the submod name is the string representation of the certificate Subject, as described in <span>[<a href="#RFC4514" class="cite xref">RFC4514</a>]</span>.
-For example: "spdm:C=CA,O=ACME,OU=Widget,CN=0123456789".<a href="#section-3.1.6-3.2.1" class="pilcrow">¶</a></p>
+            <li class="normal" id="section-3.1.4-3.2">
+              <p id="section-3.1.4-3.2.1">Otherwise, the submod name is the string representation of the certificate Subject, as described in <span>[<a href="#RFC4514" class="cite xref">RFC4514</a>]</span>.
+For example: "spdm:C=CA,O=ACME,OU=Widget,CN=0123456789".<a href="#section-3.1.4-3.2.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
@@ -1896,7 +2149,7 @@ Therefore, the Verifier <span class="bcp14">MUST</span> be a variation-tolerant 
         </h3>
 <p id="section-4.2-1">Cryptographic protection can be obtained by wrapping the <code>dat</code> claims-set in a COSE Web Token (CWT) <span>[<a href="#RFC8392" class="cite xref">RFC8392</a>]</span>.
 In this case, the signature structure <span class="bcp14">MUST</span> be a tagged (18) COSE_Sign1.
-Alternatively, a DAT can be part of a Conceptual Message Wrapper (CMW) <span>[<a href="#I-D.ietf-rats-msg-wrap" class="cite xref">I-D.ietf-rats-msg-wrap</a>]</span> collection.
+Alternatively, a DAT can be part of a Conceptual Message Wrapper (CMW) <span>[<a href="#RFC9999" class="cite xref">RFC9999</a>]</span> collection.
 In this case, the DAT claims-set can be a UCCS <span>[<a href="#RFC9781" class="cite xref">RFC9781</a>]</span> and the protection is provided by the signed CMW.<a href="#section-4.2-1" class="pilcrow">¶</a></p>
 <p id="section-4.2-2">The flexibility provided by the COSE <span>[<a href="#RFC9052" class="cite xref">RFC9052</a>]</span> format should be sufficient to adapt to the level of cryptographic agility required for specific use cases.
 It is <span class="bcp14">RECOMMENDED</span> that commonly adopted algorithms, such as those discussed in <span>[<a href="#RFC9053" class="cite xref">RFC9053</a>]</span>, are used.
@@ -2024,7 +2277,7 @@ The claims-set <span class="bcp14">MUST</span> include a suitable <code>eat_prof
         </h3>
 <p id="section-5.2-1">A new claims-set <span class="bcp14">MUST</span> define a suitable naming convention for the <code>submod</code> keys associated with it.
 When creating this convention, ensure that it does not clash with any existing ones.<a href="#section-5.2-1" class="pilcrow">¶</a></p>
-<p id="section-5.2-2">See <a href="#spdm-submod-name" class="auto internal xref">Section 3.1.6</a> for the blueprint.<a href="#section-5.2-2" class="pilcrow">¶</a></p>
+<p id="section-5.2-2">See <a href="#spdm-submod-name" class="auto internal xref">Section 3.1.4</a> for the blueprint.<a href="#section-5.2-2" class="pilcrow">¶</a></p>
 <p id="section-5.2-3">The concrete name derived by the naming scheme is anticipated to be used to map the Attester to a corresponding CoRIM <span>[<a href="#I-D.ietf-rats-corim" class="cite xref">I-D.ietf-rats-corim</a>]</span> environment map.
 This map can then be used to locate matching Reference Values and Endorsements during the appraisal process.
 This type of "evidence transformation" is outside the scope of this document and will be covered by an associated CoRIM profile.<a href="#section-5.2-3" class="pilcrow">¶</a></p>
@@ -2057,28 +2310,47 @@ dat = {
   &amp;(eat_submods: 266) =&gt; {+ device-name =&gt; $device-claims-set},
 }
 device-name = text
-$device-claims-set /= spdm-claims / pcie-legacy-claims
-spdm-claims = {
-  &amp;(eat_profile: 265) =&gt; "tag:linaro.org,2025:device-spdm#1.0.0",
-  spdm-artefacts,
-  ? &amp;(vca: 3804) =&gt; bytes,
+$device-claims-set /= spdm-raw-claims / spdm-extracted-claims / pcie\
+                                                       -legacy-claims
+spdm-raw-claims = {
+  &amp;(eat_profile: 265) =&gt; "tag:ietf.org,2026:eat/da/spdm-raw#1.0",
+  vca-claim,
+  ? &amp;(raw-measurements: 3809) =&gt; bytes,
+  ? challenge-claim,
+  &amp;(certificate-chain: 3810) =&gt; spdm-certificates,
+  ? &amp;(raw-measurement-extension-log: 3811) =&gt; bytes / mel-detached,
+  ? tdisp-claim,
 }
-spdm-artefacts //= ((
-        &amp;(measurements: 3802) =&gt; spdm-measurements,
-        &amp;(certificates: 3803) =&gt; spdm-certificates,
-        ? &amp;(challenge: 3807) =&gt; spdm-signature,
-        ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface\
-                                                             -report,
-      ) // (
-        &amp;(measurements: 3802) =&gt; spdm-measurements,
-        ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface\
-                                                             -report,
-      ) // (
-        &amp;(certificates: 3803) =&gt; spdm-certificates,
-        ? &amp;(challenge: 3807) =&gt; spdm-signature,
-        ? &amp;(device-interface-report: 3808) =&gt; tdisp-device-interface\
-                                                             -report,
-      ))
+spdm-extracted-claims = {
+  &amp;(eat_profile: 265) =&gt; "tag:ietf.org,2026:eat/da/spdm-extracted#1.\
+                                                                  0",
+  ? &amp;(extracted-measurements: 3802) =&gt; spdm-measurements,
+  &amp;(certificates: 3803) =&gt; spdm-certificates,
+  ? &amp;(raw-artefacts: 3812) =&gt; spdm-raw-artefacts,
+  ? &amp;(extracted-measurement-extension-log: 3813) =&gt; mel-data / mel-\
+                                                            detached,
+  ? tdisp-claim,
+}
+spdm-raw-artefacts = {
+  ? vca-claim,
+  ? &amp;(raw-measurements: 3809) =&gt; bytes,
+  ? challenge-claim,
+}
+vca-claim = (&amp;(vca: 3804) =&gt; bytes)
+challenge-claim = (&amp;(challenge: 3807) =&gt; spdm-signature)
+tdisp-claim = (&amp;(tdisp-device-interface-report: 3808) =&gt; tdisp-\
+                                             device-interface-report)
+mel-data = {
+  &amp;(measurement-extension-log: 0) =&gt; measurement-extension-log-type,
+  &amp;(mel-specification-sel: 1) =&gt; int,
+  &amp;(measurement-specification-sel: 2) =&gt; int,
+}
+measurement-extension-log-type = bytes
+mel-detached = {
+  &amp;(href: 0) =&gt; uri,
+  &amp;(thumbprint: 1) =&gt; eatmc.digest,
+}
+eatmc.digest = digest
 spdm-measurement = {
   &amp;(component-type: 1) =&gt; component-type,
   measurement,
@@ -2115,10 +2387,7 @@ aux-cert-slot-4 = 4
 aux-cert-slot-5 = 5
 aux-cert-slot-6 = 6
 aux-cert-slot-7 = 7
-spdm-measurements = {
-  + block-id =&gt; spdm-measurement,
-  ? "signature" =&gt; spdm-signature,
-}
+spdm-measurements = {+ block-id =&gt; spdm-measurement}
 block-id = 1 .. 239
 hash-algorithm-type /= &amp;(tpm_alg_sha_256: 0) / &amp;(tpm_alg_sha_384: 2\
 ) / &amp;(tpm_alg_sha_512: 4) / &amp;(tpm_alg_sha3_256: 8) / &amp;(\
@@ -2209,6 +2478,30 @@ In particular, the considerations discussed in Sections <span><a href="https://r
 The hardware implementation of a device guarantees that functions are mutually exclusive; in other words, operations performed on one function do not affect other functions.
 The TDISP standard also guarantees that, while a device function is in the CONFIG_LOCK or RUN state, its characteristics cannot be modified by untrusted parties.
 However, faulty hardware or an inadequate implementation of the TDISP specification could be exploited by an attacker for side-channel attacks.<a href="#section-7-3" class="pilcrow">¶</a></p>
+<div id="sec-extracted">
+<section id="section-7.1">
+        <h3 id="name-extracted-claims">
+<a href="#section-7.1" class="section-number selfRef">7.1. </a><a href="#name-extracted-claims" class="section-name selfRef">Extracted Claims</a>
+        </h3>
+<p id="section-7.1-1">With extracted claims (<a href="#spdm-trust-models" class="auto internal xref">Section 3.1.1</a>), the Lead Attester signs the Verifier's nonce, but the nonce is not necessarily conveyed to the device.
+As a result, the signature does not protect against replay of device artefacts between the Device Attester and the Lead Attester.<a href="#section-7.1-1" class="pilcrow">¶</a></p>
+<p id="section-7.1-2">The security of the composite Attester therefore relies on the following assumptions:<a href="#section-7.1-2" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-7.1-3.1">
+            <p id="section-7.1-3.1.1">The path between the Lead Attester and the Device Attester is secure, i.e., there are no interposers on the evidence collection path.<a href="#section-7.1-3.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-7.1-3.2">
+            <p id="section-7.1-3.2.1">The Device Attester has not been compromised.<a href="#section-7.1-3.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-7.1-3.3">
+            <p id="section-7.1-3.3.1">The state of the device has not changed between the time its artefacts were captured and the time they were retrieved.<a href="#section-7.1-3.3.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-7.1-4">None of these threats is mitigated by the DAT itself.
+Deployments should ensure that the Lead Attester's own Evidence conveys the information needed to establish that the above assumptions hold, e.g., by measuring the software involved in evidence collection, so that the Verifier (or Relying Party) can evaluate it and make an informed decision.
+Where such assumptions cannot be made, raw claims (<a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a>) allow the Verifier to establish freshness directly with the device.<a href="#section-7.1-4" class="pilcrow">¶</a></p>
+</section>
+</div>
 </section>
 </div>
 <div id="privacy-considerations">
@@ -2235,17 +2528,17 @@ The differential encryption considerations discussed in Section <span><a href="h
 <a href="#section-9.1" class="section-number selfRef">9.1. </a><a href="#name-new-cwt-claims-registration" class="section-name selfRef">New CWT Claims Registrations</a>
         </h3>
 <p id="section-9.1-1">IANA is requested to register the following claims in the "CBOR Web Token (CWT) Claims" registry <span>[<a href="#IANA.cwt" class="cite xref">IANA.cwt</a>]</span>.<a href="#section-9.1-1" class="pilcrow">¶</a></p>
-<div id="spdm-measurements-claim">
+<div id="spdm-extracted-measurements-claim">
 <section id="section-9.1.1">
-          <h4 id="name-spdm-measurements-claim">
-<a href="#section-9.1.1" class="section-number selfRef">9.1.1. </a><a href="#name-spdm-measurements-claim" class="section-name selfRef">SPDM Measurements Claim</a>
+          <h4 id="name-spdm-extracted-measurements">
+<a href="#section-9.1.1" class="section-number selfRef">9.1.1. </a><a href="#name-spdm-extracted-measurements" class="section-name selfRef">SPDM Extracted Measurements Claim</a>
           </h4>
 <ul class="normal">
 <li class="normal" id="section-9.1.1-1.1">
-              <p id="section-9.1.1-1.1.1">Claim Name: spdm-measurements<a href="#section-9.1.1-1.1.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.1-1.1.1">Claim Name: spdm-extracted-measurements<a href="#section-9.1.1-1.1.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.1-1.2">
-              <p id="section-9.1.1-1.2.1">Claim Description: SPDM Measurements<a href="#section-9.1.1-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.1-1.2.1">Claim Description: SPDM Extracted Measurements<a href="#section-9.1.1-1.2.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.1-1.3">
               <p id="section-9.1.1-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.1-1.3.1" class="pilcrow">¶</a></p>
@@ -2260,7 +2553,7 @@ The differential encryption considerations discussed in Section <span><a href="h
               <p id="section-9.1.1-1.6.1">Change Controller: IETF<a href="#section-9.1.1-1.6.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.1-1.7">
-              <p id="section-9.1.1-1.7.1">Specification Document(s): <a href="#spdm-measurements" class="auto internal xref">Section 3.1.1</a> of RFCthis<a href="#section-9.1.1-1.7.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.1-1.7.1">Specification Document(s): <a href="#spdm-measurements" class="auto internal xref">Section 3.1.3.1</a> of RFCthis<a href="#section-9.1.1-1.7.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
@@ -2290,7 +2583,7 @@ The differential encryption considerations discussed in Section <span><a href="h
               <p id="section-9.1.2-1.6.1">Change Controller: IETF<a href="#section-9.1.2-1.6.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.2-1.7">
-              <p id="section-9.1.2-1.7.1">Specification Document(s): <a href="#spdm-certificates" class="auto internal xref">Section 3.1.3</a> of RFCthis<a href="#section-9.1.2-1.7.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.2-1.7.1">Specification Document(s): <a href="#spdm-certificates" class="auto internal xref">Section 3.1.3.2</a> of RFCthis<a href="#section-9.1.2-1.7.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
@@ -2320,7 +2613,7 @@ The differential encryption considerations discussed in Section <span><a href="h
               <p id="section-9.1.3-1.6.1">Change Controller: IETF<a href="#section-9.1.3-1.6.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.3-1.7">
-              <p id="section-9.1.3-1.7.1">Specification Document(s): <a href="#spdm-vca" class="auto internal xref">Section 3.1.5</a> of RFCthis<a href="#section-9.1.3-1.7.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.3-1.7.1">Specification Document(s): <a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a> of RFCthis<a href="#section-9.1.3-1.7.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
@@ -2385,62 +2678,212 @@ The differential encryption considerations discussed in Section <span><a href="h
           </ul>
 </section>
 </div>
-<div id="spdm-challenge-claim">
+<div id="spdm-raw-measurements-claim">
 <section id="section-9.1.6">
-          <h4 id="name-spdm-challenge-claim-2">
-<a href="#section-9.1.6" class="section-number selfRef">9.1.6. </a><a href="#name-spdm-challenge-claim-2" class="section-name selfRef">SPDM Challenge Claim</a>
+          <h4 id="name-spdm-raw-measurements-claim">
+<a href="#section-9.1.6" class="section-number selfRef">9.1.6. </a><a href="#name-spdm-raw-measurements-claim" class="section-name selfRef">SPDM Raw Measurements Claim</a>
           </h4>
 <ul class="normal">
 <li class="normal" id="section-9.1.6-1.1">
-              <p id="section-9.1.6-1.1.1">Claim Name: spdm-challenge<a href="#section-9.1.6-1.1.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.6-1.1.1">Claim Name: spdm-raw-measurements<a href="#section-9.1.6-1.1.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.2">
-              <p id="section-9.1.6-1.2.1">Claim Description: SPDM Challenge signature block<a href="#section-9.1.6-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.6-1.2.1">Claim Description: SPDM Raw Measurements Transcript<a href="#section-9.1.6-1.2.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.3">
               <p id="section-9.1.6-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.6-1.3.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.4">
-              <p id="section-9.1.6-1.4.1">Claim Key: CPA3807<a href="#section-9.1.6-1.4.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.6-1.4.1">Claim Key: CPA3809<a href="#section-9.1.6-1.4.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.5">
-              <p id="section-9.1.6-1.5.1">Claim Value Type(s): map<a href="#section-9.1.6-1.5.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.6-1.5.1">Claim Value Type(s): bytes<a href="#section-9.1.6-1.5.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.6">
               <p id="section-9.1.6-1.6.1">Change Controller: IETF<a href="#section-9.1.6-1.6.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.6-1.7">
-              <p id="section-9.1.6-1.7.1">Specification Document(s): <a href="#spdm-challenge" class="auto internal xref">Section 3.1.2</a> of RFCthis<a href="#section-9.1.6-1.7.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.6-1.7.1">Specification Document(s): <a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a> of RFCthis<a href="#section-9.1.6-1.7.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
 </div>
-<div id="tdisp-device-interface-report">
+<div id="spdm-certificate-chain-claim">
 <section id="section-9.1.7">
-          <h4 id="name-tdisp-device-interface-repor">
-<a href="#section-9.1.7" class="section-number selfRef">9.1.7. </a><a href="#name-tdisp-device-interface-repor" class="section-name selfRef">TDISP Device Interface Report</a>
+          <h4 id="name-spdm-certificate-chain-clai">
+<a href="#section-9.1.7" class="section-number selfRef">9.1.7. </a><a href="#name-spdm-certificate-chain-clai" class="section-name selfRef">SPDM Certificate Chain Claim</a>
           </h4>
 <ul class="normal">
 <li class="normal" id="section-9.1.7-1.1">
-              <p id="section-9.1.7-1.1.1">Claim Name: tdisp-device-interface-report<a href="#section-9.1.7-1.1.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.7-1.1.1">Claim Name: spdm-certificate-chain<a href="#section-9.1.7-1.1.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.2">
-              <p id="section-9.1.7-1.2.1">Claim Description: TDISP Device Interface Report<a href="#section-9.1.7-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.7-1.2.1">Claim Description: SPDM Raw Certificate Chain<a href="#section-9.1.7-1.2.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.3">
               <p id="section-9.1.7-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.7-1.3.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.4">
-              <p id="section-9.1.7-1.4.1">Claim Key: CPA3808<a href="#section-9.1.7-1.4.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.7-1.4.1">Claim Key: CPA3810<a href="#section-9.1.7-1.4.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.5">
-              <p id="section-9.1.7-1.5.1">Claim Value Type(s): map<a href="#section-9.1.7-1.5.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.7-1.5.1">Claim Value Type(s): bytes<a href="#section-9.1.7-1.5.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.6">
               <p id="section-9.1.7-1.6.1">Change Controller: IETF<a href="#section-9.1.7-1.6.1" class="pilcrow">¶</a></p>
 </li>
             <li class="normal" id="section-9.1.7-1.7">
-              <p id="section-9.1.7-1.7.1">Specification Document(s): <a href="#interface-report" class="auto internal xref">Section 3.1.4</a> of RFCthis<a href="#section-9.1.7-1.7.1" class="pilcrow">¶</a></p>
+              <p id="section-9.1.7-1.7.1">Specification Document(s): <a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a> of RFCthis<a href="#section-9.1.7-1.7.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+</section>
+</div>
+<div id="spdm-raw-measurement-extension-log-claim">
+<section id="section-9.1.8">
+          <h4 id="name-spdm-raw-measurement-extens">
+<a href="#section-9.1.8" class="section-number selfRef">9.1.8. </a><a href="#name-spdm-raw-measurement-extens" class="section-name selfRef">SPDM Raw Measurement Extension Log Claim</a>
+          </h4>
+<ul class="normal">
+<li class="normal" id="section-9.1.8-1.1">
+              <p id="section-9.1.8-1.1.1">Claim Name: spdm-raw-measurement-extension-log<a href="#section-9.1.8-1.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.2">
+              <p id="section-9.1.8-1.2.1">Claim Description: SPDM Raw Measurement Extension Log<a href="#section-9.1.8-1.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.3">
+              <p id="section-9.1.8-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.8-1.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.4">
+              <p id="section-9.1.8-1.4.1">Claim Key: CPA3811<a href="#section-9.1.8-1.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.5">
+              <p id="section-9.1.8-1.5.1">Claim Value Type(s): bytes<a href="#section-9.1.8-1.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.6">
+              <p id="section-9.1.8-1.6.1">Change Controller: IETF<a href="#section-9.1.8-1.6.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.8-1.7">
+              <p id="section-9.1.8-1.7.1">Specification Document(s): <a href="#spdm-raw-claims" class="auto internal xref">Section 3.1.2</a> of RFCthis<a href="#section-9.1.8-1.7.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+</section>
+</div>
+<div id="tdisp-device-interface-report">
+<section id="section-9.1.9">
+          <h4 id="name-tdisp-device-interface-repor">
+<a href="#section-9.1.9" class="section-number selfRef">9.1.9. </a><a href="#name-tdisp-device-interface-repor" class="section-name selfRef">TDISP Device Interface Report</a>
+          </h4>
+<ul class="normal">
+<li class="normal" id="section-9.1.9-1.1">
+              <p id="section-9.1.9-1.1.1">Claim Name: tdisp-device-interface-report<a href="#section-9.1.9-1.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.2">
+              <p id="section-9.1.9-1.2.1">Claim Description: TDISP Device Interface Report<a href="#section-9.1.9-1.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.3">
+              <p id="section-9.1.9-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.9-1.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.4">
+              <p id="section-9.1.9-1.4.1">Claim Key: CPA3808<a href="#section-9.1.9-1.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.5">
+              <p id="section-9.1.9-1.5.1">Claim Value Type(s): map<a href="#section-9.1.9-1.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.6">
+              <p id="section-9.1.9-1.6.1">Change Controller: IETF<a href="#section-9.1.9-1.6.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.9-1.7">
+              <p id="section-9.1.9-1.7.1">Specification Document(s): <a href="#interface-report" class="auto internal xref">Section 3.1.3.6</a> of RFCthis<a href="#section-9.1.9-1.7.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+</section>
+</div>
+<div id="spdm-challenge-claim">
+<section id="section-9.1.10">
+          <h4 id="name-spdm-challenge-claim-2">
+<a href="#section-9.1.10" class="section-number selfRef">9.1.10. </a><a href="#name-spdm-challenge-claim-2" class="section-name selfRef">SPDM Challenge Claim</a>
+          </h4>
+<ul class="normal">
+<li class="normal" id="section-9.1.10-1.1">
+              <p id="section-9.1.10-1.1.1">Claim Name: spdm-challenge<a href="#section-9.1.10-1.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.2">
+              <p id="section-9.1.10-1.2.1">Claim Description: SPDM Challenge signature block<a href="#section-9.1.10-1.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.3">
+              <p id="section-9.1.10-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.10-1.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.4">
+              <p id="section-9.1.10-1.4.1">Claim Key: CPA3807<a href="#section-9.1.10-1.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.5">
+              <p id="section-9.1.10-1.5.1">Claim Value Type(s): map<a href="#section-9.1.10-1.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.6">
+              <p id="section-9.1.10-1.6.1">Change Controller: IETF<a href="#section-9.1.10-1.6.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.10-1.7">
+              <p id="section-9.1.10-1.7.1">Specification Document(s): <a href="#spdm-challenge" class="auto internal xref">Section 3.1.3.5</a> of RFCthis<a href="#section-9.1.10-1.7.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+</section>
+</div>
+<div id="spdm-raw-artefacts-claim">
+<section id="section-9.1.11">
+          <h4 id="name-spdm-raw-artefacts-claim">
+<a href="#section-9.1.11" class="section-number selfRef">9.1.11. </a><a href="#name-spdm-raw-artefacts-claim" class="section-name selfRef">SPDM Raw Artefacts Claim</a>
+          </h4>
+<ul class="normal">
+<li class="normal" id="section-9.1.11-1.1">
+              <p id="section-9.1.11-1.1.1">Claim Name: spdm-raw-artefacts<a href="#section-9.1.11-1.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.2">
+              <p id="section-9.1.11-1.2.1">Claim Description: SPDM Raw Artefacts<a href="#section-9.1.11-1.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.3">
+              <p id="section-9.1.11-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.11-1.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.4">
+              <p id="section-9.1.11-1.4.1">Claim Key: CPA3812<a href="#section-9.1.11-1.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.5">
+              <p id="section-9.1.11-1.5.1">Claim Value Type(s): map<a href="#section-9.1.11-1.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.6">
+              <p id="section-9.1.11-1.6.1">Change Controller: IETF<a href="#section-9.1.11-1.6.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.11-1.7">
+              <p id="section-9.1.11-1.7.1">Specification Document(s): <a href="#spdm-raw-artefacts" class="auto internal xref">Section 3.1.3.3</a> of RFCthis<a href="#section-9.1.11-1.7.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
+</section>
+</div>
+<div id="spdm-extracted-measurement-extension-log-claim">
+<section id="section-9.1.12">
+          <h4 id="name-spdm-extracted-measurement-">
+<a href="#section-9.1.12" class="section-number selfRef">9.1.12. </a><a href="#name-spdm-extracted-measurement-" class="section-name selfRef">SPDM Extracted Measurement Extension Log Claim</a>
+          </h4>
+<ul class="normal">
+<li class="normal" id="section-9.1.12-1.1">
+              <p id="section-9.1.12-1.1.1">Claim Name: spdm-extracted-measurement-extension-log<a href="#section-9.1.12-1.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.2">
+              <p id="section-9.1.12-1.2.1">Claim Description: SPDM Extracted Measurement Extension Log<a href="#section-9.1.12-1.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.3">
+              <p id="section-9.1.12-1.3.1">JWT Claim Name: N/A<a href="#section-9.1.12-1.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.4">
+              <p id="section-9.1.12-1.4.1">Claim Key: CPA3813<a href="#section-9.1.12-1.4.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.5">
+              <p id="section-9.1.12-1.5.1">Claim Value Type(s): bytes<a href="#section-9.1.12-1.5.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.6">
+              <p id="section-9.1.12-1.6.1">Change Controller: IETF<a href="#section-9.1.12-1.6.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-9.1.12-1.7">
+              <p id="section-9.1.12-1.7.1">Specification Document(s): <a href="#spdm-extracted-claims" class="auto internal xref">Section 3.1.3</a> of RFCthis<a href="#section-9.1.12-1.7.1" class="pilcrow">¶</a></p>
 </li>
           </ul>
 </section>
@@ -2463,10 +2906,6 @@ The differential encryption considerations discussed in Section <span><a href="h
 <dt id="I-D.ietf-rats-epoch-markers">[I-D.ietf-rats-epoch-markers]</dt>
         <dd>
 <span class="refAuthor">Birkholz, H.</span>, <span class="refAuthor">Fossati, T.</span>, <span class="refAuthor">Pan, W.</span>, <span class="refAuthor">Mihalcea, I.</span>, and <span class="refAuthor">C. Bormann</span>, <span class="refTitle">"Epoch Markers"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-rats-epoch-markers-09</span>, <time datetime="2026-11-16" class="refDate">16 November 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-rats-epoch-markers-09">https://datatracker.ietf.org/doc/html/draft-ietf-rats-epoch-markers-09</a>&gt;</span>. </dd>
-<dd class="break"></dd>
-<dt id="I-D.ietf-rats-msg-wrap">[I-D.ietf-rats-msg-wrap]</dt>
-        <dd>
-<span class="refAuthor">Birkholz, H.</span>, <span class="refAuthor">Smith, N.</span>, <span class="refAuthor">Fossati, T.</span>, <span class="refAuthor">Tschofenig, H.</span>, and <span class="refAuthor">D. Glaze</span>, <span class="refTitle">"RATS Conceptual Messages Wrapper (CMW)"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-rats-msg-wrap-23</span>, <time datetime="2025-12-11" class="refDate">11 December 2025</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-rats-msg-wrap-23">https://datatracker.ietf.org/doc/html/draft-ietf-rats-msg-wrap-23</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="IANA.cwt">[IANA.cwt]</dt>
         <dd>
@@ -2516,6 +2955,14 @@ The differential encryption considerations discussed in Section <span><a href="h
         <dd>
 <span class="refAuthor">Lundblade, L.</span>, <span class="refAuthor">Birkholz, H.</span>, and <span class="refAuthor">T. Fossati</span>, <span class="refTitle">"Entity Attestation Token (EAT) Media Types"</span>, <span class="seriesInfo">RFC 9782</span>, <span class="seriesInfo">DOI 10.17487/RFC9782</span>, <time datetime="2025-05" class="refDate">May 2025</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9782">https://www.rfc-editor.org/rfc/rfc9782</a>&gt;</span>. </dd>
 <dd class="break"></dd>
+<dt id="RFC9999">[RFC9999]</dt>
+        <dd>
+<span class="refAuthor">Birkholz, H.</span>, <span class="refAuthor">Smith, N.</span>, <span class="refAuthor">Fossati, T.</span>, and <span class="refAuthor">H. Tschofenig</span>, <span class="refTitle">"Remote ATtestation procedureS (RATS) Conceptual Message Wrapper (CMW)"</span>, <span class="seriesInfo">RFC 9999</span>, <span class="seriesInfo">DOI 10.17487/RFC9999</span>, <time datetime="2026-07" class="refDate">July 2026</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9999">https://www.rfc-editor.org/rfc/rfc9999</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="RFC10013">[RFC10013]</dt>
+        <dd>
+<span class="refAuthor">Frost, S.</span>, <span class="refAuthor">Fossati, T.</span>, <span class="refAuthor">Tschofenig, H.</span>, and <span class="refAuthor">H. Birkholz</span>, <span class="refTitle">"Entity Attestation Token (EAT) Measured Component"</span>, <span class="seriesInfo">RFC 10013</span>, <span class="seriesInfo">DOI 10.17487/RFC10013</span>, <time datetime="2026-07" class="refDate">July 2026</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc10013">https://www.rfc-editor.org/rfc/rfc10013</a>&gt;</span>. </dd>
+<dd class="break"></dd>
 <dt id="STD94">[STD94]</dt>
       <dd>
 <span class="refAuthor">Bormann, C.</span> and <span class="refAuthor">P. Hoffman</span>, <span class="refTitle">"Concise Binary Object Representation (CBOR)"</span>, <span class="seriesInfo">STD 94</span>, <span class="seriesInfo">RFC 8949</span>, <span class="seriesInfo">DOI 10.17487/RFC8949</span>, <time datetime="2020-12" class="refDate">December 2020</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc8949">https://www.rfc-editor.org/rfc/rfc8949</a>&gt;</span>. </dd>
@@ -2551,7 +2998,7 @@ The differential encryption considerations discussed in Section <span><a href="h
       <h2 id="name-examples">
 <a href="#appendix-A" class="section-number selfRef">Appendix A. </a><a href="#name-examples" class="section-name selfRef">Examples</a>
       </h2>
-<div class="lang-cbor-diag sourcecode" id="appendix-A-1">
+<div class="breakable lang-cbor-diag sourcecode" id="appendix-A-1">
 <pre>
 =============== NOTE: '\' line wrapping per RFC 8792 ================
 
@@ -2562,8 +3009,8 @@ f9efc3341597f75f8d94432ad39566a8c5704b2004ba001c094f475bfc057f9f25d7\
        aa40cd86cd30ebaae746fb19f008c1e6a1f23ad6a178e18dceda918f7f6e',
   / submods / 266: {
     "spdm:ACME:WIDGET-A:0123456789": {
-      / profile / 265: "tag:linaro.org,2025:device-spdm#1.0.0",
-      / measurements / 0x0eda: {
+      / profile / 265: "tag:ietf.org,2026:eat/da/spdm-extracted#1.0",
+      / extracted-measurements / 0x0eda: {
         1: {
           / component-type /  1: 2, / hardware config /
           / raw-measurement / 3: h'4f6d616861'
@@ -2576,8 +3023,8 @@ f9efc3341597f75f8d94432ad39566a8c5704b2004ba001c094f475bfc057f9f25d7\
       }
     },
     "spdm:C=CA,O=ACME,OU=Widget-B,CN=9876543210": {
-      / profile / 265: "tag:linaro.org,2025:device-spdm#1.0.0",
-      / measurements / 0x0eda: {
+      / profile / 265: "tag:ietf.org,2026:eat/da/spdm-extracted#1.0",
+      / extracted-measurements / 0x0eda: {
         1: {
           / component-type / 1: 1, / mutable firmware /
           / digest-measurement / 2: [
@@ -2597,6 +3044,13 @@ f9efc3341597f75f8d94432ad39566a8c5704b2004ba001c094f475bfc057f9f25d7\
         / device certs / 0: h'61746865697A656178696C6C6172',
         / aux certs (slot=2) / 2: h'23451576923AE99106783948598A'
       }
+    },
+    "spdm:ACME:WIDGET-C:5555555555": {
+      / profile / 265: "tag:ietf.org,2026:eat/da/spdm-raw#1.0",
+      / vca / 0x0edc: h'11e3000001',
+      / raw-measurements / 0x0ee1: h'e0010203',
+      / certificate-chain / 0x0ee2: { / device certs / 0: h'3082010a\
+                                                                  ' }
     }
   }
 }
@@ -2613,11 +3067,11 @@ f9efc3341597f75f8d94432ad39566a8c5704b2004ba001c094f475bfc057f9f25d7\
 In this setup, a Trusted Virtual Machine (TVM) executes on a Confidential Platform, which provides the confidential computing environment.
 One or more devices (e.g., a GPU) are assigned to the TVM.<a href="#appendix-B-1" class="pilcrow">¶</a></p>
 <p id="appendix-B-2">Within the TVM, a Lead Attester agent, e.g., a userland daemon, can collect Evidence from the Confidential Platform, as well as from all the assigned devices, using the relevant ABI offered by the guest OS kernel.<a href="#appendix-B-2" class="pilcrow">¶</a></p>
-<p id="appendix-B-3">When a challenger (i.e., a Verifier or a Relying Party) requests Evidence from the TVM, the Lead Attester broadcasts the received nonce to all the sub-Attesters, obtains Evidence from each of them and assembles the composite Evidence using a CMW Collection (Section 3.3 of <span>[<a href="#I-D.ietf-rats-msg-wrap" class="cite xref">I-D.ietf-rats-msg-wrap</a>]</span>).
-It then signs the composite Evidence using its key material as shown in <a href="#fig-ratsd-token" class="auto internal xref">Figure 2</a>.<a href="#appendix-B-3" class="pilcrow">¶</a></p>
+<p id="appendix-B-3">When a challenger (i.e., a Verifier or a Relying Party) requests Evidence from the TVM, the Lead Attester broadcasts the received nonce to all the sub-Attesters, obtains Evidence from each of them and assembles the composite Evidence using a CMW Collection (Section 3.3 of <span>[<a href="#RFC9999" class="cite xref">RFC9999</a>]</span>).
+It then signs the composite Evidence using its key material as shown in <a href="#fig-ratsd-token" class="auto internal xref">Figure 3</a>.<a href="#appendix-B-3" class="pilcrow">¶</a></p>
 <p id="appendix-B-4">The claims obtained by the assigned devices are repackaged into DAT submods, which are then signed as part of the CMW collection using the Lead Attester key.<a href="#appendix-B-4" class="pilcrow">¶</a></p>
 <span id="name-composite-attestation-evide"></span><div id="fig-ratsd-token">
-<figure id="figure-2">
+<figure id="figure-3">
         <div id="appendix-B-5.1">
           <div class="alignCenter art-svg artwork" id="appendix-B-5.1.1">
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="336" width="560" viewBox="0 0 560 336" class="diagram" text-anchor="middle" font-family="monospace" font-size="13px" stroke-linecap="round">
@@ -2685,7 +3139,7 @@ It then signs the composite Evidence using its key material as shown in <a href=
             </svg><a href="#appendix-B-5.1.1" class="pilcrow">¶</a>
 </div>
 </div>
-<figcaption><a href="#figure-2" class="selfRef">Figure 2</a>:
+<figcaption><a href="#figure-3" class="selfRef">Figure 3</a>:
 <a href="#name-composite-attestation-evide" class="selfRef">Composite Attestation Evidence</a>
         </figcaption></figure>
 </div>
@@ -2700,6 +3154,7 @@ It then signs the composite Evidence using its key material as shown in <a href=
 <p id="appendix-C-1">Thank you
 Basma El Gaabouri,
 Carl Wallace,
+Dave Thaler,
 Giri Mandyam,
 <span class="contact-name">Ionuț Mihalcea</span>,
 James Bottomley,
@@ -2707,6 +3162,7 @@ Jon Lange,
 Lukas Wunner,
 Michael Richardson,
 Ned Smith,
+Paul Howard,
 Roksana Golizadeh Mojarad,
 Simon Frost,
 Yogesh Deshpande
