@@ -1,5 +1,7 @@
 DA_TOKEN_FRAGS := da-token.cddl
-DA_TOKEN_FRAGS += spdm-claims.cddl
+DA_TOKEN_FRAGS += spdm-raw-claims.cddl
+DA_TOKEN_FRAGS += spdm-extracted-claims.cddl
+DA_TOKEN_FRAGS += library.cddl
 DA_TOKEN_FRAGS += spdm-measurement.cddl
 DA_TOKEN_FRAGS += spdm-certificates.cddl
 DA_TOKEN_FRAGS += spdm-measurements.cddl
