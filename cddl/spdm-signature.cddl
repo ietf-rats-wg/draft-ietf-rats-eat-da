@@ -29,15 +29,6 @@ hash-algorithm-type /= &(tpm_alg_sm3_256: 64)
 ; M1 /= GET_CERTIFICATE , CHALLENGE (A2, B4, C1)
 ; M1 /= CHALLENGE (A2, B2, C1)
 ;
-; See signature generation and verification algorithms for
-; MEASUREMENTS messages on page 126.
-;
-; L1 = Concatenate(VCA, GET_MEASUREMENTS_REQUEST1,
-;               MEASUREMENTS_RESPONSE1, ...,
-;               GET_MEASUREMENTS_REQUESTn-1,
-;               MEASUREMENTS_RESPONSEn-1,
-;               GET_MEASUREMENTS_REQUESTn, MEASUREMENTS_RESPONSEn)
-;
 spdm-signature = {
    &(slot: 1) => 0..7, ; Slot of the certificate chain used to
                        ; authenticate the measurement.  Default
@@ -45,7 +36,7 @@ spdm-signature = {
    &(requester-nonce: 2) => bytes .size 32,
    &(responder-nonce: 3) => bytes .size 32,
    &(combined-spdm-prefix: 4) => bytes .size 100,
-   &(IL1: 5) => bytes, ; M1 or L1 (see comment above)
+   &(M1: 5) => bytes, ; see M1 definition in above comment
    &(base-hash-algo: 6) => hash-algorithm-type,
    &(signature: 7) => bytes
 }
