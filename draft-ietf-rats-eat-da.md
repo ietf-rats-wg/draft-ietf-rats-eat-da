@@ -339,8 +339,6 @@ Included in the signature are all the elements needed by a third party entity to
 Those elements include M1 for challenge signatures (see CDDL below), the combined SPDM prefix and nonces provided by the requester and responder.
 The slot number of the leaf certificate used to sign the measurement log is also provided.
 
-TODO(mathieu) adjust the challenge definition (i.e., we do not need L1, IIUC)
-
 ~~~ cddl
 {::include-fold cddl/spdm-signature.cddl}
 ~~~
