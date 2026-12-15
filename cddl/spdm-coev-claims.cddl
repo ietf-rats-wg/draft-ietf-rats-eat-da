@@ -1,0 +1,18 @@
+spdm-coev-claims = {
+  &(eat_profile: 265) => "tag:ietf.org,2026:eat/da/spdm-coev#1.0"
+  &(measurements: 273) => [ coev-measurements-format ]
+  ? vca-claim
+  ? challenge-claim
+  ? tdisp-claim
+}
+
+; EAT measurements-format (Section 4.2.16 of RFC 9711) carrying
+; application/ce+cbor (CoAP Content-Format 10571)
+coev-measurements-format = [
+  content-type: 10571,
+  content-format: bytes .cbor concise-evidence
+]
+
+; Placeholder.  Defined in [TCG.CE] (concise-evidence.cddl) and not
+; reproduced here.
+concise-evidence = { * any => any } / #6.571({ * any => any })
