@@ -1,7 +1,7 @@
 ; Negotiation transcript (GET_VERSION ... ALGORITHMS)
 vca-claim = ( &(vca: 3804) => bytes )
 
-challenge-claim = ( &(challenge: 3807) => spdm-signature )
+challenge-claim = ( &(challenge: 3807) => spdm-challenge )
 
 tdisp-claim = ( &(tdisp-device-interface-report: 3808) => tdisp-device-interface-report )
 

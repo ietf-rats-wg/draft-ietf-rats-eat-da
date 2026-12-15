@@ -1,10 +1,10 @@
 spdm-extracted-claims = {
   &(eat_profile: 265) => "tag:ietf.org,2026:eat/da/spdm-extracted#1.0"
   ? &(extracted-measurements: 3802) => spdm-measurements
-  &(certificates: 3803) => spdm-certificates
-  ? &(raw-artefacts: 3812) => spdm-raw-artefacts
+  &(certificates-chain: 3803) => spdm-certificates
   ? &(extracted-measurement-extension-log: 3813) => mel-data / mel-detached
   ? tdisp-claim
+  ? &(raw-artefacts: 3812) => spdm-raw-artefacts
 }
 
 ; Raw transcripts, e.g., for debugging
