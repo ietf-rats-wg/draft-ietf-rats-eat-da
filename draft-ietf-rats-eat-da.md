@@ -54,6 +54,12 @@ normative:
   RFC9999: cmw
   I-D.ietf-rats-epoch-markers: epoch-markers
   RFC10013: eatmc
+  TCG.CE:
+    -: tcg-ce
+    target: https://trustedcomputinggroup.org/wp-content/uploads/TCG-DICE-Concise-Evidence-Binding-for-SPDM-Version-1.0-Revision-54_pub.pdf
+    author:
+    - org: Trusted Computing Group
+    title: "DICE Concise Evidence Binding for SPDM, Version 1.0, Revision 54"
 
 informative:
   I-D.ietf-rats-corim: corim
@@ -365,6 +371,24 @@ The `tdisp-device-interface-report` map MUST NOT be empty.
 {::include-fold cddl/tdisp-device-interface-report.cddl}
 ~~~
 
+
+### SPDM CoEV Claims {#spdm-coev-claims}
+
+The CoEV claims-set conveys the parsed SPDM artefacts as TCG Concise Evidence (CoEV) {{TCG.CE}}.
+It consists of:
+
+* `measurements` (273): the EAT `measurements` claim ({{Section 4.2.16 of -rats-eat}}) with a single entry of CoAP Content-Format 10571 (`application/ce+cbor`) whose body is the CBOR-encoded CoEV.
+* `vca`, `challenge` and `tdisp-device-interface-report` (optional): as defined above.
+  These have no representation in CoEV.
+
+~~~ cddl
+{::include-fold cddl/spdm-coev-claims.cddl}
+~~~
+
+The CoEV carries the device's measurements and keys.
+The environment of its triples identifies the device and MUST be consistent with the submodule name ({{spdm-submod-name}}).
+The certificate chain of each populated slot is conveyed in an Attest Key triple attached to the same environment, with the slot number as `mkey`.
+<cref>Specify the mapping of SPDM measurement blocks and certificate slots onto CoEV triples, and the digest algorithm identifiers to use.</cref>
 
 ### Submodule Naming {#spdm-submod-name}
 
