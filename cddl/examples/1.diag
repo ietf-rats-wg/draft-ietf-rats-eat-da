@@ -4,20 +4,20 @@
   / submods / 266: {
     "spdm:ACME:WIDGET-A:0123456789": {
       / profile / 265: "tag:ietf.org,2026:eat/da/spdm-extracted#1.0",
-      / extracted-measurements / 0x0eda: {
+      / extracted-measurements / 3802: {
         1: {
           / component-type /  1: 2, / hardware config /
           / raw-measurement / 3: h'4f6d616861'
         }
       },
-      / certificates / 0x0edb: {
+      / certificates / 3803: {
         / device certs / 0: h'676f616e6e61747261646974696f6e6d6f6e676572'
         / no aux certs /
       }
     },
     "spdm:C=CA,O=ACME,OU=Widget-B,CN=9876543210": {
       / profile / 265: "tag:ietf.org,2026:eat/da/spdm-extracted#1.0",
-      / extracted-measurements / 0x0eda: {
+      / extracted-measurements / 3802: {
         1: {
           / component-type / 1: 1, / mutable firmware /
           / digest-measurement / 2: [
@@ -33,16 +33,16 @@
           ]
         }
       },
-      / certificates / 0x0edb: {
+      / certificates / 3803: {
         / device certs / 0: h'61746865697A656178696C6C6172',
         / aux certs (slot=2) / 2: h'23451576923AE99106783948598A'
       }
     },
     "spdm:ACME:WIDGET-C:5555555555": {
       / profile / 265: "tag:ietf.org,2026:eat/da/spdm-raw#1.0",
-      / vca / 0x0edc: h'11e3000001',
-      / raw-measurements / 0x0ee1: h'e0010203',
-      / certificate-chain / 0x0ee2: { / device certs / 0: h'3082010a' }
+      / vca / 3804: h'11e3000001',
+      / raw-measurements / 3809: h'e0010203',
+      / certificate-chain / 3810: { / device certs / 0: h'3082010a' }
     }
   }
 }
